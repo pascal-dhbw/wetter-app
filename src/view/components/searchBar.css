@@ -1,0 +1,81 @@
+/* Suchleiste: Eingabefeld + Button, darunter das Dropdown */
+.search {
+    position: relative;
+    display: flex;
+    gap: 8px;
+    width: 100%;                /* Handy: volle Breite */
+}
+
+.autocomplete {
+    position: relative;
+    flex: 1;
+}
+
+.autocomplete input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    font: inherit;
+}
+
+.autocomplete input:focus {
+    outline: none;
+    border-color: var(--blue);
+}
+
+/* Hinweis bei falscher Eingabe (rote Box, gut lesbar auf jedem Hintergrund) */
+.search-feedback {
+    position: absolute;
+    top: 100%;
+    margin-top: 6px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #fee2e2;
+    color: #991b1b;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ohne Text ausblenden */
+.search-feedback:empty {
+    display: none;
+}
+
+/* Dropdown-Liste */
+.autocomplete-items {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1000;              /* über der Karte */
+    margin: 6px 0 0;
+    padding: 6px;
+    list-style: none;
+    background: white;
+    color: #0f172a;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.autocomplete-items li {
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.autocomplete-items li:hover {
+    background: #eff6ff;
+}
+
+.autocomplete-items li.active {
+    background: var(--blue);
+    color: white;
+}
+
+/* Desktop: feste Breite */
+@media (min-width: 768px) {
+    .search {
+        width: 420px;
+    }
+}

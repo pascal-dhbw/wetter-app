@@ -1,0 +1,15 @@
+/* Wetterkarte: Buttons oben, Karte darunter */
+.map-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.map {
+    z-index: 0;                 /* Karten-Buttons bleiben unter der Kopfzeile */
+    height: 60vh;
+    min-height: 320px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+}

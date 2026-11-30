@@ -1,0 +1,14 @@
+/* Hintergrund: Bild über die ganze Seite, liegt hinter allem anderen */
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-size: cover;
+    background-position: center bottom;
+}
+
+/* Ein Bild pro Tageszeit und Wetter */
+body[data-bg="day-clear"] .background   { background-image: url("../assets/backgrounds/day-clear.svg"); }
+body[data-bg="day-rain"] .background    { background-image: url("../assets/backgrounds/day-rain.svg"); }
+body[data-bg="night-clear"] .background { background-image: url("../assets/backgrounds/night-clear.svg"); }
+body[data-bg="night-rain"] .background  { background-image: url("../assets/backgrounds/night-rain.svg"); }

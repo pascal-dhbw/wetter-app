@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMax slice">
+    
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#4f5b68"/><stop offset="0.6" stop-color="#8593a1"/><stop offset="1" stop-color="#b7c1cb"/>
+  </linearGradient></defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+    
+  <g transform="translate(250 120) scale(1.6)" fill="#5c6774" opacity="1">
+    <ellipse cx="0" cy="30" rx="150" ry="45"/>
+    <circle cx="-60" cy="10" r="55"/>
+    <circle cx="10" cy="-15" r="75"/>
+    <circle cx="80" cy="15" r="50"/>
+  </g>
+    
+  <g transform="translate(800 90) scale(1.9)" fill="#525d69" opacity="1">
+    <ellipse cx="0" cy="30" rx="150" ry="45"/>
+    <circle cx="-60" cy="10" r="55"/>
+    <circle cx="10" cy="-15" r="75"/>
+    <circle cx="80" cy="15" r="50"/>
+  </g>
+    
+  <g transform="translate(1350 140) scale(1.6)" fill="#5c6774" opacity="1">
+    <ellipse cx="0" cy="30" rx="150" ry="45"/>
+    <circle cx="-60" cy="10" r="55"/>
+    <circle cx="10" cy="-15" r="75"/>
+    <circle cx="80" cy="15" r="50"/>
+  </g>
+    
+  <g transform="translate(560 260) scale(1.2)" fill="#6b7683" opacity="0.9">
+    <ellipse cx="0" cy="30" rx="150" ry="45"/>
+    <circle cx="-60" cy="10" r="55"/>
+    <circle cx="10" cy="-15" r="75"/>
+    <circle cx="80" cy="15" r="50"/>
+  </g>
+    
+  <g transform="translate(1150 290) scale(1.1)" fill="#6b7683" opacity="0.9">
+    <ellipse cx="0" cy="30" rx="150" ry="45"/>
+    <circle cx="-60" cy="10" r="55"/>
+    <circle cx="10" cy="-15" r="75"/>
+    <circle cx="80" cy="15" r="50"/>
+  </g>
+    <g fill="#6d7b88"><rect x="520" y="624" width="38" height="186"/><rect x="562" y="597" width="70" height="213"/><rect x="636" y="614" width="59" height="196"/><rect x="699" y="564" width="70" height="246"/><rect x="773" y="650" width="48" height="160"/><rect x="825" y="651" width="67" height="159"/><rect x="896" y="656" width="40" height="154"/><rect x="940" y="656" width="51" height="154"/><rect x="995" y="617" width="71" height="193"/><rect x="1070" y="569" width="63" height="241"/></g>
+    
+  <path fill="#6b8270" d="M0 700 Q200 600 420 660 T860 640 T1300 610 T1600 650 V1000 H0Z"/>
+  <path fill="#536b5a" d="M0 790 Q260 700 520 760 T1040 740 T1600 720 V1000 H0Z"/>
+  <path fill="#3f5546" d="M0 880 Q300 800 640 860 T1280 850 T1600 830 V1000 H0Z"/>
+    
+  <defs><pattern id="rain" width="60" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(12)">
+    <line x1="10" y1="0" x2="10" y2="28" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+    <line x1="40" y1="45" x2="40" y2="70" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+  </pattern></defs>
+  <rect width="1600" height="1000" fill="url(#rain)" opacity="0.55"/></svg>

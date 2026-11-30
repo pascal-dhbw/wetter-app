@@ -1,0 +1,142 @@
+/* =========================================================
+   Grund-Design der ganzen Seite: Farben, Schrift, Kopfzeile,
+   Seitenaufbau und Footer.
+   Die Styles der einzelnen Bausteine liegen in components/.
+   Mobile first: oben Handy, unten (@media) Desktop.
+   ========================================================= */
+
+/* ---------- Farben und Werte an einer Stelle ---------- */
+:root {
+    --text-muted: rgba(255, 255, 255, 0.8);
+    --glass: rgba(15, 23, 42, 0.45);       /* halbdurchsichtige Kästen */
+    --border: rgba(255, 255, 255, 0.25);
+    --blue: #3b82f6;
+    --radius: 16px;
+}
+
+/* ---------- Grundlagen ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI", system-ui, Arial, sans-serif;
+    color: white;
+    background-color: #1e3a5f;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+/* Elemente mit dem Attribut "hidden" immer ausblenden */
+[hidden] {
+    display: none !important;
+}
+
+/* ---------- Kopfzeile ---------- */
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;              /* über der Karte */
+    display: flex;
+    flex-wrap: wrap;            /* Handy: Suche rutscht in eine eigene Zeile */
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(10px);
+}
+
+.brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.nav a {
+    padding: 6px 12px;
+    border-radius: 999px;
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.nav a.active {
+    background: white;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+/* ---------- Seiten ---------- */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+.page {
+    display: grid;
+    gap: 24px;
+}
+
+.hero {
+    display: grid;
+    gap: 14px;
+    justify-items: start;
+}
+
+.eyebrow {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+h1 {
+    font-size: 2.2rem;
+    line-height: 1.15;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.lead,
+.status {
+    color: var(--text-muted);
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    padding: 16px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* ---------- Desktop (ab 768px Breite) ---------- */
+@media (min-width: 768px) {
+    .topbar {
+        flex-wrap: nowrap;
+        padding: 14px 28px;
+    }
+
+    main {
+        padding: 56px 28px;
+    }
+
+    h1 {
+        font-size: 3.2rem;
+    }
+
+    .page-start {
+        grid-template-columns: 1fr 1fr;   /* Text links, Slideshow rechts */
+        align-items: center;
+    }
+}

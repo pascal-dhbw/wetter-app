@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wetter-App</title>
+    <link rel="stylesheet" href="./base.css">
+    <link rel="stylesheet" href="./main.css">
+    <!-- Symbol im Browser-Tab -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛅</text></svg>">
+
+    <!-- Controller: lädt die Stationen und verbindet Model und View -->
+    <script type="module" src="/controller/app.js"></script>
+    <!-- View: startet Seiten, Slideshow, Karte und Hintergrund -->
+    <script type="module" src="/view/main.js"></script>
+</head>
+<body>
+    <!-- Hintergrundbild (components/background.js) -->
+    <div class="background"></div>
+
+    <!-- Kopfzeile: Logo, Navigation, Suchleiste -->
+    <header class="topbar">
+        <a class="brand" href="#/">⛅ Wetter-App</a>
+
+        <nav class="nav">
+            <a href="#/" id="nav-start">Start</a>
+            <a href="#/wetter" id="nav-wetter">Wetter</a>
+            <a href="#/karte" id="nav-karte">Karte</a>
+        </nav>
+
+        <!-- Suchleiste mit Dropdown (components/searchBar.js) -->
+        <form id="cityForm" class="search" autocomplete="off">
+            <div class="autocomplete">
+                <input id="myInput" type="text" placeholder="Städtename eingeben …">
+            </div>
+            <button type="submit" class="btn">Suchen</button>
+            <p id="searchFeedback" class="search-feedback"></p>
+        </form>
+    </header>
+
+    <main>
+        <!-- Seite 1: Startseite -->
+        <section id="page-start" class="page page-start">
+            <div class="hero">
+                <p class="eyebrow">Daten vom Deutschen Wetterdienst</p>
+                <h1>Das Wetter in deiner Stadt</h1>
+                <p class="lead">
+                    Gib oben einen Städtenamen ein und sieh Temperatur, Luftfeuchte,
+                    Wind, Niederschlag und Luftdruck. Auf der Karte siehst du
+                    Regenradar und Unwetterwarnungen für ganz Deutschland.
+                </p>
+                <a class="btn btn-large" href="#/karte">Zur Wetterkarte</a>
+            </div>
+
+            <!-- Slideshow (components/slideshow.js) -->
+            <div id="slideshow" class="slideshow"></div>
+        </section>
+
+        <!-- Seite 2: Wetter der gesuchten Stadt -->
+        <section id="page-wetter" class="page" hidden>
+            <h1>Aktuelles Wetter</h1>
+            <p id="weatherStatus" class="status">Noch keine Stadt gewählt. Nutze die Suche oben.</p>
+
+            <!-- 2x3 Grid (components/weatherGrid.js) -->
+            <div id="weatherGrid" class="weather-grid"></div>
+        </section>
+
+        <!-- Seite 3: Interaktive Wetterkarte -->
+        <section id="page-karte" class="page" hidden>
+            <h1>Wetterkarte</h1>
+            <p class="status">Verschieben und zoomen mit Maus oder Finger. Oben wählst du die Ebene.</p>
+
+            <!-- Karte (components/weatherMap.js) -->
+            <div id="weatherMap"></div>
+        </section>
+    </main>
+
+    <footer class="footer">Wetterdaten: Deutscher Wetterdienst</footer>
+</body>
+</html>
