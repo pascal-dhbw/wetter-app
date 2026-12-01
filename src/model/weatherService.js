@@ -1,6 +1,6 @@
 import { db } from '../db/index.ts';
 import { stations } from '../db/schema.ts';
-import { like } from 'drizzle-orm';
+import { like, eq } from 'drizzle-orm';
 
 /**
  * 
@@ -35,6 +35,16 @@ export async function getAllCities()
   .from(stations);
 
   return matches.map((row) => row.city);
+}
+
+export async function findCoordinatesById(id) 
+{
+
+  const matches = await db.select({latitude: stations.latitude, longitude: stations.longitude})
+  .from(stations)
+  .where(eq(stations.stationId, id));
+
+  return matches[0] ?? null 
 }
 
 

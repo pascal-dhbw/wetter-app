@@ -19,11 +19,12 @@ function normalizeValue(raw) {
  * und überführt sie in ein einheitliches WeatherData-Objekt
  * 
  * @param {object} weather_data - Roh-JSON der DWD-API 
- * @param {{stationId: string, city: string, icao: string | null}} station 
+ * @param {{stationId: string, city: string, icao: string | null}} station
+ * @param {{latitude: number, longitude: number} | null} coords 
  * @returns {WeatherData}
  */
 
-export function parseJSON (weather_data, station) 
+export function parseJSON (weather_data, station, coords) 
 {
     console.log(station.stationId, weather_data);
     const stationData = weather_data?.[station.stationId];
@@ -41,6 +42,8 @@ export function parseJSON (weather_data, station)
     const stationId = station.stationId;
     const city = station.city;
     const icao = station.icao;
+    const latitude = coords?.latitude ?? null;
+    const longitude = coords?.longitude ?? null;
     const temperature = normalizeValue(f1.temperature[currentIndex]);
     const humidity = normalizeValue(f1.humidity?.[currentIndex]);
     
@@ -56,6 +59,8 @@ export function parseJSON (weather_data, station)
         stationId,
         city,
         icao,
+        latitude,
+        longitude,
         temperature,
         humidity,
         windSpeed,

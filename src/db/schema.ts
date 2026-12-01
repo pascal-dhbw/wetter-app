@@ -1,4 +1,4 @@
-import { sqliteTable, integer, text } from 'drizzle-orm/sqlite-core'
+import { sqliteTable, integer, text, real } from 'drizzle-orm/sqlite-core'
 
 export const stations = sqliteTable('stations', {
   id: integer({ mode: 'number' }).primaryKey({
@@ -7,4 +7,6 @@ export const stations = sqliteTable('stations', {
   city: text().notNull(),
   stationId: text('station_id').notNull().unique(),
   icao: text(),
+  latitude: real(),
+  longitude: real()
 })

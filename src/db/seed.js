@@ -14,13 +14,15 @@ lines = lines.filter(line => line.trim() !== '');
 
 const parsedStations = [];
 lines.forEach(line => {
-    const [rawId, rawIcao, rawCity] = line.split(';');
+    const [rawId, rawIcao, rawCity, rawLatitude, rawLongitude] = line.split(';');
     if(!rawId || rawId.trim() === '' || !rawCity || rawCity.trim() === '') return;
 
     const station = {
         stationId: rawId.trim(),
         icao: rawIcao?.trim() === '----' ? null : rawIcao?.trim(),
-        city: rawCity.trim()
+        city: rawCity.trim(),
+        latitude: parseFloat(rawLatitude?.trim()),
+        longitude: parseFloat(rawLongitude?.trim())
     };
 
     parsedStations.push(station);

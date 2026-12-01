@@ -6,11 +6,13 @@ const show = (value, unit, digits = 1) =>
 // Die sechs Variablen der GUI: Stadt, Celsius, Luftfeuchte, Wind,
 // Niederschlag, Luftdruck (= 2x3 Grid)
 export class WeatherData {
-  constructor({ stationId, city, icao, temperature, humidity, windSpeed,
+  constructor({ stationId, city, icao, latitude, longitude, temperature, humidity, windSpeed,
                 precipitation, pressure, isDay, updatedAt }) {
     this.stationId = stationId;
     this.city = city;                   // Stadt
-    this.icao = icao;                   // ICAO                
+    this.icao = icao;                   // ICAO  
+    this.latitude = latitude;           // Breitengrad
+    this.longitude = longitude;         // Längengrad
     this.temperature = temperature;     // Celsius, °C
     this.humidity = humidity;           // Luftfeuchte, %
     this.windSpeed = windSpeed;         // Wind, km/h
