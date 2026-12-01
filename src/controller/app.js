@@ -1,38 +1,56 @@
-import { fetchStationsCsv, parseStationsCsv, findStationIdByCity, cityNamesIncludesCity } from "../model/weatherService.js";
+// CONTROLLER: Verbindet Server-Daten (SQLite & DWD-API), Model und View.
+
+import { WeatherData } from "../model/weatherModel.js";
 import { autocomplete } from "../view/autocomplete.js";
-import { getValueFromForm } from "../view/weatherView.js";
-import { fetchWeatherData } from "../model/dwd_api.js";
-import { parseJSON } from "../model/weatherMapper.js";
+import {
+  getValueFromForm,
+  renderWeather,
+  showWeatherLoading,
+  showWeatherError,
+} from "../view/weatherView.js";
 
-document.addEventListener("DOMContentLoaded", async () => {
-  // 1. CSV laden
-  const csvText = await fetchStationsCsv();
-  // 2. Text in Objekt-Array umwandeln
-  const stations = parseStationsCsv(csvText);
-  // 3. Array nur mit Städtenamen erzeugen
-  const cityNames = [...new Set(stations.map(station => station.city))];
+/**
+ * Startet den Controller im Browser, nachdem initView() das DOM aufgebaut hat.
+ *
+ * @param {{
+ *   getCities: () => Promise<string[]>,
+ *   getWeatherByCity: (payload: { data: string }) => Promise<object>
+ * }} api
+ */
+export async function initController({ getCities, getWeatherByCity }) {
+  try {
+    // 1. Alle verfügbaren Städtenamen vom Server (SQLite) laden
+    const cityNames = await getCities();
 
-  // 4. Autocomplete starten:
-  const inputElement = document.getElementById("myInput");
-  autocomplete(inputElement, cityNames);
+    // 2. Autocomplete-Dropdown für das Eingabefeld initialisieren
+    const inputElement = document.getElementById("myInput");
+    autocomplete(inputElement, cityNames);
 
-  // 5. Wert aus Form auslesen
-  getValueFromForm((city) => {
-    if (cityNamesIncludesCity(cityNames, city)) {
-      const station = findStationIdByCity(city, stations);
+    // 3. Formular-Submit abfangen und Wetterdaten inkl. Koordinaten laden
+    getValueFromForm(async (city) => {
+      showWeatherLoading(city);
 
-      fetchWeatherData(station.station_id)
-        .then((weather_data) => parseJSON(weather_data, station))
-        .then((weather) => {
-          console.log(weather);
-        })
-        .catch((error) => {
-          console.error("Fehler beim Laden der Wetterdaten:", error);
-        });
+      try {
+        // Server Function aufrufen (holt Station-ID, Koordinaten, DWD-JSON & parst es)
+        const weatherDto = await getWeatherByCity({ data: city });
 
-      return true;
-    }
-    return false;
-  });
-});
+        // Aus dem serialisierten JSON wieder eine echte WeatherData-Instanz bauen,
+        // damit alle Formatierungs-Methoden (temperatureText(), backgroundKey(), ...) verfügbar sind
+        const weather = new WeatherData(weatherDto);
 
+        // Ergebnis in der View anzeigen (Grid, Status & Hintergrund-SVG)
+        renderWeather(weather);
+      } catch (error) {
+        console.error("Fehler beim Laden der Wetterdaten:", error);
+        showWeatherError(
+          error instanceof Error
+            ? error.message
+            : `Keine Wetterdaten für "${city}" verfügbar.`
+        );
+      }
+    });
+  } catch (error) {
+    console.error("Fehler beim Initialisieren des Controllers:", error);
+    showWeatherError("Städteliste konnte nicht vom Server geladen werden.");
+  }
+}

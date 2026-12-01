@@ -1,21 +1,3 @@
-export function getValueFromForm(onSubmit) {
-    const inputElement = document.getElementById("myInput");
-
-    inputElement.addEventListener("input", () => {
-        inputElement.setCustomValidity("");
-    })
-    document.getElementById("cityForm").addEventListener("submit", (event) => {event.preventDefault()
-    const city = document.getElementById("myInput").value.trim();
-
-   const isValid = onSubmit(city);
-   if(isValid){inputElement.value = "" }
-   else 
-    { 
-    inputElement.setCustomValidity("Bitte wählen Sie eine gültige Stadt aus der Dropdown-Liste.");
-    inputElement.reportValidity();
-    }
-    }
-    
 // VIEW-Schnittstelle: Über diese Datei spricht der Controller mit der View.
 // Die eigentlichen Bausteine liegen in components/ – hier werden sie nur
 // zusammengesteckt. Die View holt selbst keine Daten.
@@ -70,6 +52,7 @@ export function renderWeather(weather) {
 
   weatherBackground = weather.backgroundKey();
   setBackground(weatherBackground);
+  weatherMap.focusLocation(weather.latitude, weather.longitude, weather.city);
   goToPage("wetter");
 }
 

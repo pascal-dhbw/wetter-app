@@ -79,3 +79,16 @@
         width: 420px;
     }
 }
+
+.search input {
+  color: #111827 !important;
+}
+
+.search input::placeholder {
+  color: #6b7280 !important;
+  opacity: 1;
+}
+
+.autocomplete-items li {
+  color: #111827;
+}

@@ -4,8 +4,19 @@
 
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
+import markerIcon2x from "leaflet/dist/images/marker-icon-2x.png";
+import markerIcon from "leaflet/dist/images/marker-icon.png";
+import markerShadow from "leaflet/dist/images/marker-shadow.png";
 import "./weatherMap.css";
 import { createButton } from "./button.js";
+
+// Standard-Nadel für Vite/Bundler reparieren
+delete L.Icon.Default.prototype._getIconUrl;
+L.Icon.Default.mergeOptions({
+  iconRetinaUrl: markerIcon2x,
+  iconUrl: markerIcon,
+  shadowUrl: markerShadow,
+});
 
 const DWD_MAP_SERVER = "https://maps.dwd.de/geoserver/dwd/wms";
 
@@ -60,10 +71,35 @@ export function createWeatherMap(element) {
     button.classList.add("active");
   }
 
+  // Nadel auf die gesuchte Stadt setzen und Karte dorthin zentrieren
+  let cityMarker = null;
+  let lastCoords = null;
+
+  function focusLocation(latitude, longitude, label = "") {
+    if (typeof latitude !== "number" || typeof longitude !== "number") return;
+
+    lastCoords = [latitude, longitude];
+
+    if (!cityMarker) {
+      cityMarker = L.marker(lastCoords).addTo(map);
+    } else {
+      cityMarker.setLatLng(lastCoords);
+    }
+
+    if (label) {
+      cityMarker.bindPopup(label).openPopup();
+    }
+
+    map.setView(lastCoords, 10);
+  }
+
   // Wenn die Karte vorher unsichtbar war, muss sie ihre Größe neu messen
   function refresh() {
     map.invalidateSize();
+    if (lastCoords) {
+      map.setView(lastCoords, 10);
+    }
   }
 
-  return { refresh };
+  return { refresh, focusLocation };
 }

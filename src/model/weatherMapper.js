@@ -20,7 +20,7 @@ function normalizeValue(raw) {
  * 
  * @param {object} weather_data - Roh-JSON der DWD-API 
  * @param {{stationId: string, city: string, icao: string | null}} station
- * @param {{latitude: number, longitude: number} | null} coords 
+ * @param {{latitude: number | null, longitude: number | null} | null} coords 
  * @returns {WeatherData}
  */
 
