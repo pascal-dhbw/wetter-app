@@ -1,11 +1,13 @@
 import { WeatherData } from "./weatherModel.js";
 
 /** 
-* Teilt alle Werte durch 10, da z.B. temp = 100 = 10°C
-* Der DWD kodiert fehlende Sensorwerte mit dem Platzhalter 32767.
+* Teilt alle Werte durch 10, z.B. temp = 100 = 10°C
+* Der DWD kodiert fehlende Sensorwerte mit dem Platzhalter 32767. (Maximalwert 16-Bit Integer)
+* 
+* @param {number} raw
 */
-function normalizeValue(raw) {
-
+function normalizeValue(raw) 
+{
     if(raw === null || raw === undefined || raw === 32767 || typeof raw !== "number") {
         return null;
     }

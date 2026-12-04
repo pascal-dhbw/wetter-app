@@ -34,7 +34,8 @@ export class WeatherData {
   backgroundKey() {
     const time = this.isDay ? "day" : "night";
     const sky = this.precipitation > 0 ? "rain" : "clear";
-    return `${time}-${sky}`;
+    const ground = this.temperature <= 0 ? "snow" : "clear";
+    return `${time}-${sky}-${ground}`;
   }
 }
 
