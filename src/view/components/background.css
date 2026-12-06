@@ -12,3 +12,5 @@ body[data-bg="day-clear"] .background   { background-image: url("../assets/backg
 body[data-bg="day-rain"] .background    { background-image: url("../assets/backgrounds/day-rain.svg"); }
 body[data-bg="night-clear"] .background { background-image: url("../assets/backgrounds/night-clear.svg"); }
 body[data-bg="night-rain"] .background  { background-image: url("../assets/backgrounds/night-rain.svg"); }
+body[data-bg="day-snow"]  .background { background-image: url("../assets/backgrounds/day-snow.svg"); }
+body[data-bg="night-snow"] .background { background-image: url("../assets/backgrounds/night-snow.svg");}

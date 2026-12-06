@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070d1f" />
+      <stop offset="55%" stop-color="#101d3b" />
+      <stop offset="100%" stop-color="#192b52" />
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbe0" stop-opacity="0.35" />
+      <stop offset="60%" stop-color="#a8c0e8" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#101d3b" stop-opacity="0" />
+    </radialGradient>
+    <g id="snowflake" stroke="#ffffff" stroke-linecap="round">
+      <line x1="0" y1="-12" x2="0" y2="12" stroke-width="2" />
+      <line x1="-10.4" y1="-6" x2="10.4" y2="6" stroke-width="2" />
+      <line x1="-10.4" y1="6" x2="10.4" y2="-6" stroke-width="2" />
+      <polyline points="-3,-8 0,-5 3,-8" fill="none" stroke-width="1.5" />
+      <polyline points="-3,8 0,5 3,8" fill="none" stroke-width="1.5" />
+      <polyline points="-8.5,-1.5 -4.5,-2.5 -5.5,-6.5" fill="none" stroke-width="1.5" />
+      <polyline points="8.5,1.5 4.5,2.5 5.5,6.5" fill="none" stroke-width="1.5" />
+      <polyline points="-8.5,1.5 -4.5,2.5 -5.5,6.5" fill="none" stroke-width="1.5" />
+      <polyline points="8.5,-1.5 4.5,-2.5 5.5,-6.5" fill="none" stroke-width="1.5" />
+    </g>
+  </defs>
+
+  
+  <rect width="1600" height="1000" fill="url(#nightSky)" />
+
+  
+  <circle cx="1180" cy="230" r="230" fill="url(#moonGlow)" />
+  <path d="M1190 155 A75 75 0 1 0 1265 265 A60 60 0 1 1 1190 155 Z" fill="#f7f4cf" />
+
+  
+  <g fill="#16233d">
+    <rect x="690" y="660" width="42" height="60" />
+    <rect x="740" y="635" width="58" height="85" />
+    <rect x="812" y="555" width="34" height="165" />
+    <rect x="905" y="568" width="80" height="152" />
+    <rect x="1040" y="575" width="56" height="145" />
+    <rect x="1104" y="553" width="60" height="167" />
+  </g>
+  
+  <g fill="#dce8f7">
+    <rect x="740" y="631" width="58" height="6" rx="3" />
+    <rect x="812" y="551" width="34" height="6" rx="3" />
+    <rect x="905" y="564" width="80" height="6" rx="3" />
+    <rect x="1104" y="549" width="60" height="6" rx="3" />
+  </g>
+  
+  <g fill="#f9e08a">
+    <rect x="795" y="650" width="6" height="8" />
+    <rect x="830" y="605" width="6" height="8" />
+    <rect x="830" y="638" width="6" height="8" />
+    <rect x="922" y="582" width="6" height="8" />
+    <rect x="945" y="582" width="6" height="8" />
+    <rect x="966" y="582" width="6" height="8" />
+    <rect x="945" y="598" width="6" height="8" />
+    <rect x="966" y="598" width="6" height="8" />
+    <rect x="1136" y="584" width="6" height="8" />
+  </g>
+
+  
+  <path d="M0 700 Q260 600 540 675 T1120 595 T1600 660 L1600 1000 L0 1000 Z" fill="#172744" />
+  <path d="M0 700 Q260 600 540 675 T1120 595 T1600 660 L1600 715 Q1120 650 540 730 T0 755 Z" fill="#dce8f7" opacity="0.92" />
+
+  <path d="M0 795 Q320 705 680 775 T1340 715 T1600 750 L1600 1000 L0 1000 Z" fill="#101c33" />
+  <path d="M0 795 Q320 705 680 775 T1340 715 T1600 750 L1600 785 Q1340 750 680 810 T0 830 Z" fill="#bfd3eb" opacity="0.75" />
+
+  <path d="M0 885 Q420 815 860 875 T1600 820 L1600 1000 L0 1000 Z" fill="#091122" />
+
+  
+  <g opacity="0.9">
+    <use href="#snowflake" transform="translate(140, 120) scale(1.1)" />
+    <use href="#snowflake" transform="translate(310, 210) scale(0.85)" />
+    <use href="#snowflake" transform="translate(460, 95) scale(1.25)" />
+    <use href="#snowflake" transform="translate(620, 260) scale(0.9)" />
+    <use href="#snowflake" transform="translate(790, 140) scale(1.15)" />
+    <use href="#snowflake" transform="translate(960, 290) scale(0.8)" />
+    <use href="#snowflake" transform="translate(1030, 110) scale(1.05)" />
+    <use href="#snowflake" transform="translate(1340, 160) scale(1.2)" />
+    <use href="#snowflake" transform="translate(1470, 310) scale(0.95)" />
+    <use href="#snowflake" transform="translate(190, 410) scale(1.2)" />
+    <use href="#snowflake" transform="translate(370, 490) scale(0.95)" />
+    <use href="#snowflake" transform="translate(550, 390) scale(1.1)" />
+    <use href="#snowflake" transform="translate(730, 470) scale(0.8)" />
+    <use href="#snowflake" transform="translate(890, 370) scale(1.25)" />
+    <use href="#snowflake" transform="translate(1080, 440) scale(0.9)" />
+    <use href="#snowflake" transform="translate(1280, 480) scale(1.15)" />
+    <use href="#snowflake" transform="translate(1490, 530) scale(0.85)" />
+    <use href="#snowflake" transform="translate(170, 790) scale(1.0)" />
+    <use href="#snowflake" transform="translate(480, 860) scale(0.85)" />
+    <use href="#snowflake" transform="translate(880, 840) scale(1.1)" />
+    <use href="#snowflake" transform="translate(1260, 880) scale(0.95)" />
+  </g>
+
+  
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="95" cy="65" r="3" /><circle cx="220" cy="175" r="4" /><circle cx="275" cy="80" r="2.5" />
+    <circle cx="390" cy="150" r="3.5" /><circle cx="520" cy="195" r="3" /><circle cx="670" cy="95" r="4" />
+    <circle cx="740" cy="215" r="2.5" /><circle cx="860" cy="85" r="3.5" /><circle cx="930" cy="185" r="3" />
+    <circle cx="1110" cy="70" r="3" /><circle cx="1290" cy="90" r="4" /><circle cx="1410" cy="220" r="3" />
+    <circle cx="1530" cy="120" r="3.5" /><circle cx="80" cy="295" r="4" /><circle cx="250" cy="330" r="2.5" />
+    <circle cx="430" cy="310" r="3.5" /><circle cx="610" cy="340" r="3" /><circle cx="810" cy="315" r="4" />
+    <circle cx="995" cy="360" r="2.5" /><circle cx="1160" cy="365" r="3.5" /><circle cx="1380" cy="380" r="3" />
+    <circle cx="120" cy="540" r="3.5" /><circle cx="290" cy="580" r="3" /><circle cx="470" cy="555" r="4" />
+    <circle cx="640" cy="590" r="2.5" /><circle cx="1010" cy="520" r="3" /><circle cx="1210" cy="560" r="3.5" />
+    <circle cx="1420" cy="600" r="4" /><circle cx="320" cy="740" r="3" /><circle cx="620" cy="760" r="3.5" />
+    <circle cx="980" cy="745" r="3" /><circle cx="1390" cy="765" r="3.5" /><circle cx="260" cy="920" r="3" />
+    <circle cx="710" cy="940" r="4" /><circle cx="1110" cy="930" r="3" /><circle cx="1480" cy="910" r="3.5" />
+  </g>
+</svg>

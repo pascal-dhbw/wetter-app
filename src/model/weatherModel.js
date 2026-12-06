@@ -1,5 +1,3 @@
-
-
 const show = (value, unit, digits = 1) =>
   value === null ? "–" : `${value.toFixed(digits)} ${unit}`;
 
@@ -33,10 +31,16 @@ export class WeatherData {
   // z. B. "night-rain" -> die View wählt dazu das passende Bild.
   backgroundKey() {
     const time = this.isDay ? "day" : "night";
-    const sky = this.precipitation > 0 ? "rain" : "clear";
-    const ground = this.temperature <= 0 ? "snow" : "clear";
-    return `${time}-${sky}-${ground}`;
+    let sky = this.precipitation > 0 ? "rain" : "clear";
+    if(this.temperatur !== null && this.temperature <= 0) sky = "snow";
+    return `${time}-${sky}`;
   }
+
+  
 }
+
+
+
+
 
 
