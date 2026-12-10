@@ -1,6 +1,6 @@
 import { db } from '../db/index.ts';
 import { stations } from '../db/schema.ts';
-import { like, eq } from 'drizzle-orm';
+import { like, eq, and, between } from 'drizzle-orm';
 
 /**
  * 
@@ -32,7 +32,13 @@ catch(err) {console.error("Fehler: ",err.message);
 export async function getAllCities() 
 {
   const matches = await db.selectDistinct({city: stations.city})
-  .from(stations);
+  .from(stations)
+  .where(
+    and(
+      between(stations.latitude, 47.2, 55.1),
+      between(stations.longitude, 5.8, 15.1)
+    )
+  );
 
   return matches.map((row) => row.city);
 }
