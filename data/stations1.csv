@@ -1,7 +1,7 @@
 ﻿ID    ;ICAO ;NAME;LAT    ;LON     
 01001 ;ENJA ;Jan Mayen            ; 70.56 ;  -8.40 
 01008 ;ENSB ;Svalbard             ; 78.15 ;  15.28 
-01025 ;---- ;Tromsoe              ; 69.41 ;  18.55 
+01025 ;---- ;Tromsö              ; 69.41 ;  18.55 
 01028 ;ENBJ ;Bjornoya             ; 74.31 ;  19.01 
 01049 ;ENAT ;Alta Lufthavn        ; 69.59 ;  23.22 
 01052 ;ENHF ;Hammerfest           ; 70.40 ;  23.40 
@@ -9,8 +9,8 @@
 01089 ;ENKR ;Kirkenes             ; 69.44 ;  29.54 
 01092 ;---- ;Makkaur Fyr          ; 70.43 ;  30.04 
 01112 ;ENBN ;Bronnoysund/Bronnoy  ; 65.27 ;  12.13 
-01149 ;---- ;Basmoen              ; 66.20 ;  14.06 
-01152 ;ENBO ;Bodoe                ; 67.16 ;  14.22 
+01149 ;---- ;Basmön              ; 66.20 ;  14.06 
+01152 ;ENBO ;Bodö                ; 67.16 ;  14.22 
 01180 ;---- ;Harstad              ; 68.48 ;  16.32 
 01194 ;---- ;Narvik               ; 68.28 ;  17.30 
 01210 ;ENAL ;Alesund Airp         ; 62.34 ;   6.07 
@@ -26,7 +26,7 @@
 01366 ;---- ;Sognefjell           ; 61.34 ;   8.00 
 01368 ;ENFG ;Fagernes             ; 61.00 ;   9.18 
 01380 ;---- ;Venabu               ; 61.39 ;  10.07 
-01384 ;ENGM ;Oslo/Gardermoen      ; 60.12 ;  11.06 
+01384 ;ENGM ;Oslo/Gardermön      ; 60.12 ;  11.06 
 01385 ;---- ;Hamar-Stavsberg      ; 60.49 ;  11.04 
 01403 ;---- ;Utsira Fyr           ; 59.19 ;   4.52 
 01415 ;ENZV ;Stavanger            ; 58.53 ;   5.38 
@@ -50,7 +50,7 @@
 02286 ;ESNU ;Umea                 ; 63.48 ;  20.17 
 02293 ;ESNS ;Skelleftehamn        ; 64.38 ;  21.05 
 02324 ;ESND ;Sveg                 ; 62.02 ;  14.22 
-02355 ;---- ;Kuggoeren Amos       ; 61.42 ;  17.31 
+02355 ;---- ;Kuggören Amos       ; 61.42 ;  17.31 
 02366 ;ESNN ;Timra/Midlanda       ; 62.31 ;  17.27 
 02378 ;ESNY ;Soderhamn            ; 61.16 ;  17.06 
 02404 ;ESKV ;Arvika               ; 59.40 ;  12.35 
@@ -63,11 +63,11 @@
 02476 ;---- ;Floda                ; 59.04 ;  16.23 
 02481 ;---- ;Sala                 ; 59.55 ;  16.41 
 02490 ;---- ;Svanberga            ; 59.50 ;  18.38 
-02493 ;---- ;Soederarm            ; 59.45 ;  19.25 
+02493 ;---- ;Söderarm            ; 59.45 ;  19.25 
 02500 ;---- ;Nordkoster           ; 58.53 ;  11.00 
 02505 ;---- ;Maseskar             ; 58.05 ;  11.20 
-02512 ;ESGP ;Goeteborg            ; 57.47 ;  11.53 
-02513 ;---- ;Goeteborg            ; 57.42 ;  12.00 
+02512 ;ESGP ;Göteborg            ; 57.47 ;  11.53 
+02513 ;---- ;Göteborg            ; 57.42 ;  12.00 
 02520 ;ESIB ;Satenas              ; 58.26 ;  12.43 
 02527 ;ESGG ;Goteborg/Landvetter  ; 57.40 ;  12.30 
 02542 ;---- ;Hallum               ; 58.19 ;  13.02 
@@ -80,7 +80,7 @@
 02586 ;---- ;Harstena             ; 58.15 ;  17.01 
 02590 ;ESSV ;Visby                ; 57.40 ;  18.21 
 02595 ;---- ;Roma/Gotland         ; 57.33 ;  18.26 
-02603 ;---- ;Broen                ; 56.52 ;  12.40 
+02603 ;---- ;Brön                ; 56.52 ;  12.40 
 02604 ;ESMT ;Halmstad             ; 56.41 ;  12.50 
 02607 ;ESDB ;Angelholm            ; 56.18 ;  12.51 
 02611 ;ESHH ;Helsingborg          ; 56.02 ;  12.46 
@@ -92,7 +92,7 @@
 02635 ;---- ;Malmo                ; 55.34 ;  13.04 
 02636 ;ESMS ;Malmo/Sturup         ; 55.33 ;  13.22 
 02641 ;ESMX ;Vaxjo                ; 56.56 ;  14.44 
-02648 ;---- ;Vaexjoe              ; 56.51 ;  14.50 
+02648 ;---- ;Vaexjö              ; 56.51 ;  14.50 
 02651 ;ESMK ;Kristianstad         ; 55.55 ;  14.05 
 02664 ;ESDF ;Ronneby              ; 56.16 ;  15.17 
 02670 ;ESMQ ;Kalmar               ; 56.41 ;  16.18 
@@ -110,7 +110,7 @@
 02912 ;---- ;Vaasa                ; 63.06 ;  21.35 
 02915 ;---- ;Viitasaari           ; 63.05 ;  25.52 
 02917 ;EFKU ;Kuopio               ; 63.01 ;  27.48 
-02929 ;EFJO ;Joensuu Apt          ; 62.40 ;  29.38 
+02929 ;EFJO ;Jönsuu Apt          ; 62.40 ;  29.38 
 02935 ;EFJY ;Jyvaskyla            ; 62.24 ;  25.41 
 02944 ;EFTP ;Tampere              ; 61.25 ;  23.35 
 02947 ;---- ;Mikkeli              ; 61.44 ;  27.18 
@@ -179,7 +179,7 @@
 03496 ;---- ;Hemsby               ; 52.41 ;   1.41 
 03499 ;---- ;Sm.Knoll             ; 52.43 ;   2.18 
 03502 ;EGUC ;Aberporth            ; 52.08 ;  -4.34 
-03503 ;---- ;Trawscoed            ; 52.20 ;  -3.57 
+03503 ;---- ;Trawscöd            ; 52.20 ;  -3.57 
 03520 ;EGBS ;Shobdon              ; 52.15 ;  -2.53 
 03534 ;EGBB ;Birmingham/Airport   ; 52.27 ;  -1.45 
 03560 ;EGVW ;Bedford              ; 52.13 ;  -0.29 
@@ -247,7 +247,7 @@
 04339 ;BGSC ;Scoresbysund         ; 70.29 ; -21.58 
 04360 ;BGAM ;Tasiilaq             ; 65.36 ; -37.38 
 04361 ;BGKK ;Kulusuk              ; 65.34 ; -37.08 
-06011 ;---- ;Faroeer              ; 62.01 ;  -6.46 
+06011 ;---- ;Faröer              ; 62.01 ;  -6.46 
 06030 ;EKYT ;Alborg               ; 57.06 ;   9.52 
 06041 ;---- ;Skagen               ; 57.46 ;  10.39 
 06052 ;---- ;Thyboron             ; 56.43 ;   8.13 
@@ -262,12 +262,12 @@
 06120 ;EKOD ;Odense               ; 55.28 ;  10.20 
 06141 ;---- ;Abed                 ; 54.50 ;  11.20 
 06147 ;---- ;Vindebaek Kyst       ; 54.53 ;  12.11 
-06160 ;EKVL ;Vaerloese            ; 55.46 ;  12.20 
+06160 ;EKVL ;Vaerlöse            ; 55.46 ;  12.20 
 06169 ;---- ;Gniben               ; 56.01 ;  11.17 
-06170 ;EKRK ;Koebenhavn/Roskilde  ; 55.35 ;  12.08 
-06174 ;---- ;Tesseboelle          ; 55.24 ;  12.09 
+06170 ;EKRK ;Köbenhavn/Roskilde  ; 55.35 ;  12.08 
+06174 ;---- ;Tessebölle          ; 55.24 ;  12.09 
 06180 ;EKCH ;Kopenhagen           ; 55.38 ;  12.40 
-06190 ;EKRN ;Roenne/Bornh.        ; 55.04 ;  14.45 
+06190 ;EKRN ;Rönne/Bornh.        ; 55.04 ;  14.45 
 06210 ;EHVB ;Valkenburg           ; 52.11 ;   4.25 
 06235 ;EHKD ;Kooy                 ; 52.55 ;   4.47 
 06240 ;EHAM ;Amsterdam            ; 52.18 ;   4.46 
@@ -280,7 +280,7 @@
 06280 ;EHGG ;Groningen            ; 53.08 ;   6.35 
 06290 ;EHTW ;Twenthe              ; 52.16 ;   6.54 
 06310 ;---- ;Vlissingen           ; 51.26 ;   3.36 
-06330 ;---- ;Hoek V.Holl.         ; 51.59 ;   4.07 
+06330 ;---- ;Hök V.Holl.         ; 51.59 ;   4.07 
 06344 ;EHRD ;Rotterdam            ; 51.57 ;   4.27 
 06350 ;EHGR ;Gilze Rijen          ; 51.34 ;   4.56 
 06370 ;EHEH ;Eindhoven            ; 51.27 ;   5.25 
@@ -313,7 +313,7 @@
 06623 ;---- ;Salen-Reutenen       ; 47.39 ;   9.01 
 06624 ;---- ;Hallau               ; 47.42 ;   8.28 
 06625 ;---- ;Fribourg Posieux     ; 46.46 ;   7.07 
-06626 ;---- ;Goesgen (Kkw)        ; 47.22 ;   7.58 
+06626 ;---- ;Gösgen (Kkw)        ; 47.22 ;   7.58 
 06628 ;---- ;Plaffeien-Obersch.   ; 46.45 ;   7.16 
 06629 ;---- ;Mühleberg / Stocker ; 46.57 ;   7.17 
 06630 ;LSZB ;Bern                 ; 46.55 ;   7.30 
@@ -325,7 +325,7 @@
 06637 ;---- ;Meiringen            ; 46.43 ;   8.10 
 06638 ;---- ;Langnau I.E.         ; 46.56 ;   7.49 
 06639 ;---- ;Napf                 ; 47.00 ;   7.56 
-06641 ;---- ;Moehlin              ; 47.34 ;   7.53 
+06641 ;---- ;Möhlin              ; 47.34 ;   7.53 
 06643 ;---- ;Wynau                ; 47.16 ;   7.47 
 06645 ;---- ;Rünenberg           ; 47.26 ;   7.53 
 06646 ;---- ;Beznau               ; 47.34 ;   8.14 
@@ -355,7 +355,7 @@
 06685 ;---- ;Glarus               ; 47.02 ;   9.04 
 06687 ;---- ;Quinten              ; 47.08 ;   9.13 
 06688 ;---- ;Crap Masegn          ; 46.50 ;   9.11 
-06689 ;---- ;Hoernli              ; 47.22 ;   8.56 
+06689 ;---- ;Hörnli              ; 47.22 ;   8.56 
 06690 ;LSZR ;Altenrhein           ; 47.29 ;   9.34 
 06693 ;---- ;Ebnat-Kappel         ; 47.16 ;   9.07 
 06700 ;LSGG ;Genf                 ; 46.15 ;   6.08 
@@ -604,12 +604,12 @@
 10130 ;---- ;Elpersbüttel        ; 54.04 ;   9.01 
 10131 ;---- ;Cuxhaven             ; 53.52 ;   8.43 
 10136 ;ETMN ;Nordholz             ; 53.46 ;   8.40 
-10139 ;---- ;Bremervoerde         ; 53.30 ;   9.10 
-10142 ;ETHI ;Itzehoe              ; 54.00 ;   9.35 
+10139 ;---- ;Bremervörde         ; 53.30 ;   9.10 
+10142 ;ETHI ;Itzehoe     ; 54.00 ;   9.35 
 10143 ;---- ;Neumünster          ; 54.05 ;   9.56 
 10146 ;---- ;Quickborn            ; 53.44 ;   9.53 
 10147 ;EDDH ;Hamburg-Fu.          ; 53.38 ;  10.00 
-10150 ;---- ;Doernick             ; 54.10 ;  10.21 
+10150 ;---- ;Dörnick             ; 54.10 ;  10.21 
 10152 ;---- ;Pelzerhaken          ; 54.05 ;  10.53 
 10156 ;EDHL ;Lübeck              ; 53.49 ;  10.42 
 10161 ;---- ;Boltenhagen          ; 54.00 ;  11.11 
@@ -682,7 +682,7 @@
 10396 ;---- ;Manschnow            ; 52.33 ;  14.33 
 10400 ;EDDL ;Düsseldorf          ; 51.18 ;   6.46 
 10401 ;ETUR ;Brüggen             ; 51.12 ;   6.08 
-10403 ;EDLN ;Moenchengladbach     ; 51.14 ;   6.30 
+10403 ;EDLN ;Mönchengladbach     ; 51.14 ;   6.30 
 10404 ;ETGY ;Kalkar               ; 51.44 ;   6.16 
 10405 ;EDLV ;Niederrhein          ; 51.36 ;   6.09 
 10406 ;---- ;Bocholt              ; 51.50 ;   6.32 
@@ -693,14 +693,14 @@
 10426 ;EDLP ;Paderborn            ; 51.37 ;   8.37 
 10427 ;---- ;K.Asten              ; 51.11 ;   8.29 
 10430 ;---- ;Bad Lippspringe      ; 51.47 ;   8.50 
-10432 ;---- ;Koeterberg           ; 51.51 ;   9.19 
+10432 ;---- ;Köterberg           ; 51.51 ;   9.19 
 10433 ;---- ;Lüdge               ; 51.52 ;   9.16 
 10435 ;---- ;Warburg              ; 51.30 ;   9.07 
 10438 ;---- ;Kassel               ; 51.18 ;   9.27 
 10439 ;ETHF ;Fritzlar             ; 51.07 ;   9.17 
 10441 ;---- ;Schauenburg-Elgersh. ; 51.17 ;   9.22 
 10442 ;---- ;Alfeld               ; 51.58 ;   9.48 
-10444 ;---- ;Goettingen           ; 51.30 ;   9.57 
+10444 ;---- ;Göttingen           ; 51.30 ;   9.57 
 10449 ;---- ;Leinefelde           ; 51.23 ;  10.19 
 10452 ;---- ;Braunlage            ; 51.43 ;  10.36 
 10453 ;---- ;Brocken              ; 51.48 ;  10.37 
@@ -721,14 +721,14 @@
 10493 ;JORG ;Preschen             ; 51.40 ;  14.38 
 10495 ;---- ;Hoyerswerda          ; 51.27 ;  14.15 
 10496 ;ETCO ;Cottbus              ; 51.47 ;  14.19 
-10499 ;EDBX ;Goerlitz             ; 51.10 ;  14.57 
+10499 ;EDBX ;Görlitz             ; 51.10 ;  14.57 
 10500 ;ETNG ;Geilenkirchen        ; 50.58 ;   6.03 
 10501 ;---- ;Aachen               ; 50.47 ;   6.06 
-10502 ;ETNN ;Noervenich           ; 50.50 ;   6.40 
+10502 ;ETNN ;Nörvenich           ; 50.50 ;   6.40 
 10505 ;---- ;Aachen-Orsbach       ; 50.48 ;   6.02 
 10506 ;---- ;Nürburg-Barweiler   ; 50.22 ;   6.52 
 10510 ;---- ;Nürburg             ; 50.20 ;   6.57 
-10513 ;EDDK ;Koeln/Bonn           ; 50.52 ;   7.10 
+10513 ;EDDK ;Köln/Bonn           ; 50.52 ;   7.10 
 10514 ;ETHM ;Mendig               ; 50.22 ;   7.19 
 10515 ;---- ;Koblenz-Bend.        ; 50.25 ;   7.35 
 10516 ;---- ;Ko-Falkenst.Kaserne  ; 50.22 ;   7.35 
@@ -787,7 +787,7 @@
 10677 ;EDQD ;Bayreuth             ; 49.59 ;  11.38 
 10684 ;EDQM ;Hof/Flughafen        ; 50.17 ;  11.51 
 10685 ;---- ;Hof                  ; 50.19 ;  11.53 
-10686 ;---- ;Wunsiedel-Schoenbrun ; 50.02 ;  11.58 
+10686 ;---- ;Wunsiedel-Schönbrun ; 50.02 ;  11.58 
 10688 ;---- ;Weiden               ; 49.40 ;  12.11 
 10704 ;---- ;Berus                ; 49.16 ;   6.41 
 10706 ;---- ;Tholey               ; 49.29 ;   7.03 
@@ -803,7 +803,7 @@
 10736 ;---- ;Mühlacker           ; 48.58 ;   8.52 
 10738 ;EDDS ;Stuttgart-Echt.      ; 48.41 ;   9.13 
 10739 ;---- ;Stuttgart-Schn.      ; 48.50 ;   9.12 
-10742 ;---- ;Oehringen            ; 49.13 ;   9.31 
+10742 ;---- ;öhringen            ; 49.13 ;   9.31 
 10743 ;ETHN ;Niederstetten        ; 49.24 ;   9.58 
 10747 ;---- ;Kaisersbach-Cronhüt ; 48.55 ;   9.41 
 10755 ;ETEB ;Ansbach              ; 49.19 ;  10.38 
@@ -824,7 +824,7 @@
 10818 ;---- ;Klippeneck           ; 48.07 ;   8.45 
 10827 ;ETGZ ;Messstetten          ; 48.11 ;   9.00 
 10828 ;---- ;Sigmaringen          ; 48.06 ;   9.15 
-10836 ;---- ;Stoetten             ; 48.40 ;   9.52 
+10836 ;---- ;Stötten             ; 48.40 ;   9.52 
 10837 ;ETHL ;Laupheim             ; 48.13 ;   9.55 
 10838 ;---- ;Ulm                  ; 48.23 ;   9.57 
 10840 ;---- ;Ulm-Maehringen       ; 48.27 ;   9.55 
@@ -865,7 +865,7 @@
 11020 ;---- ;Zwettl               ; 48.37 ;  15.12 
 11021 ;---- ;Litschau             ; 48.57 ;  15.02 
 11022 ;---- ;Retz                 ; 48.46 ;  15.56 
-11028 ;---- ;St. Poelten          ; 48.12 ;  15.37 
+11028 ;---- ;St. Pölten          ; 48.12 ;  15.37 
 11030 ;LOXT ;Tulln                ; 48.19 ;  16.07 
 11032 ;---- ;Poysdorf             ; 48.40 ;  16.38 
 11034 ;---- ;Wien/City            ; 48.12 ;  16.22 
@@ -920,27 +920,27 @@
 11210 ;---- ;Mallnitz             ; 46.59 ;  13.11 
 11212 ;---- ;Vill.Alpe            ; 46.36 ;  13.40 
 11213 ;---- ;Villach              ; 46.37 ;  13.52 
-11221 ;---- ;Koeflach             ; 47.04 ;  15.05 
+11221 ;---- ;Köflach             ; 47.04 ;  15.05 
 11231 ;LOWK ;Klagenfurt Fl.       ; 46.39 ;  14.20 
 11232 ;---- ;Feistritz            ; 46.34 ;  14.46 
 11240 ;LOWG ;Graz Fl.             ; 47.00 ;  15.26 
 11245 ;---- ;Gleichenberg         ; 46.52 ;  15.54 
 11248 ;---- ;Bad Radkersburg      ; 46.41 ;  15.59 
 11252 ;---- ;Virgen (Osttirol)    ; 47.00 ;  12.27 
-11255 ;---- ;Koetschach           ; 46.41 ;  13.00 
+11255 ;---- ;Kötschach           ; 46.41 ;  13.00 
 11270 ;---- ;Dellach Im Drautal   ; 46.44 ;  13.05 
 11272 ;---- ;Spittal/Drau (Tawes) ; 46.47 ;  13.29 
 11280 ;---- ;Murau                ; 47.07 ;  14.11 
 11285 ;---- ;Deutschlandsberg     ; 46.49 ;  15.14 
 11290 ;---- ;Graz (Universitaet)  ; 47.05 ;  15.27 
-11292 ;---- ;Lassnitzhoehe        ; 47.05 ;  15.35 
+11292 ;---- ;Lassnitzhöhe        ; 47.05 ;  15.35 
 11295 ;---- ;Leibnitz             ; 46.47 ;  15.33 
 11308 ;---- ;Warth                ; 47.15 ;  10.11 
 11310 ;---- ;Ischgl               ; 46.59 ;  10.19 
 11312 ;---- ;Galtür              ; 46.58 ;  10.11 
 11314 ;---- ;Reutte Autom.        ; 47.30 ;  10.43 
 11322 ;---- ;Mayrhofen            ; 47.10 ;  11.51 
-11340 ;---- ;Schmittenhoehe       ; 47.20 ;  12.44 
+11340 ;---- ;Schmittenhöhe       ; 47.20 ;  12.44 
 11350 ;---- ;Salzburg             ; 47.47 ;  13.03 
 11354 ;---- ;Bad Goisern          ; 47.38 ;  13.37 
 11355 ;---- ;Windischgarsten      ; 47.44 ;  14.20 
@@ -1299,11 +1299,11 @@
 23074 ;---- ;Dudinka              ; 69.24 ;  86.10 
 23205 ;---- ;Nar?Jan-Mar          ; 67.38 ;  53.01 
 23226 ;---- ;Vorkuta              ; 67.30 ;  63.58 
-23256 ;USDT ;Tazovskoe            ; 67.28 ;  78.44 
+23256 ;USDT ;Tazovskö            ; 67.28 ;  78.44 
 23330 ;USDD ;Salehard             ; 66.32 ;  66.40 
 23472 ;UOTT ;Turuhansk            ; 65.47 ;  87.56 
 23631 ;USHB ;Berezovo             ; 63.56 ;  65.03 
-23734 ;---- ;Oktjabrskoe          ; 62.27 ;  66.03 
+23734 ;---- ;Oktjabrskö          ; 62.27 ;  66.03 
 23804 ;UUYY ;Syktyvkar            ; 61.40 ;  50.51 
 23849 ;USRR ;Surgut               ; 61.21 ;  73.24 
 24125 ;---- ;Olenek               ; 68.30 ; 112.26 
@@ -1320,7 +1320,7 @@
 26231 ;---- ;Parnu-Sauga          ; 58.25 ;  24.28 
 26242 ;EETU ;Tartu                ; 58.18 ;  26.44 
 26258 ;---- ;Pskov                ; 57.49 ;  28.20 
-26298 ;---- ;Bologoe              ; 57.54 ;  34.03 
+26298 ;---- ;Bologö              ; 57.54 ;  34.03 
 26314 ;---- ;Ventspils            ; 57.24 ;  21.32 
 26346 ;---- ;Aluksne              ; 57.26 ;  27.02 
 26406 ;EVLA ;Liepaja              ; 56.29 ;  21.01 
@@ -1389,7 +1389,7 @@
 27719 ;---- ;Tula                 ; 54.14 ;  37.37 
 27730 ;---- ;Ryazan               ; 54.38 ;  39.42 
 27962 ;---- ;Penza                ; 53.07 ;  45.01 
-28076 ;---- ;Demjanskoe           ; 59.36 ;  69.17 
+28076 ;---- ;Demjanskö           ; 59.36 ;  69.17 
 28224 ;---- ;Perm                 ; 58.00 ;  56.20 
 28225 ;USPP ;Perm                 ; 57.57 ;  56.12 
 28382 ;---- ;Ust-Isim             ; 57.41 ;  71.11 
@@ -2110,7 +2110,7 @@
 68032 ;FBMN ;Maun                 ;-19.59 ;  23.25 
 68104 ;FYRK ;Walvis Bay           ;-22.53 ;  14.26 
 68110 ;---- ;Windhuk              ;-22.34 ;  17.06 
-68112 ;FYWH ;Windhoek Hosea Intl. ;-22.29 ;  17.28 
+68112 ;FYWH ;Windhök Hosea Intl. ;-22.29 ;  17.28 
 68174 ;FAPI ;Pietersburg          ;-23.50 ;  29.25 
 68190 ;---- ;Phalaborwa           ;-23.56 ;  31.09 
 68212 ;---- ;Hardap               ;-24.32 ;  17.56 
@@ -2122,7 +2122,7 @@
 68312 ;FYKT ;Keetmanshoop         ;-26.32 ;  18.07 
 68368 ;FAOR ;Johannesburg         ;-26.08 ;  28.14 
 68438 ;FAKM ;Kimberley            ;-28.48 ;  24.46 
-68442 ;FABL ;Bloemfontein         ;-29.06 ;  26.18 
+68442 ;FABL ;Blömfontein         ;-29.06 ;  26.18 
 68461 ;FABM ;Bethlehem Airport    ;-28.15 ;  28.20 
 68476 ;---- ;Ladysmith            ;-28.34 ;  29.46 
 68513 ;---- ;Koingnaas            ;-30.12 ;  17.17 
@@ -2228,7 +2228,7 @@
 72267 ;KLBB ;Lubbock 18.          ; 33.39 ;-101.49 
 72270 ;KELP ;El Paso Int.         ; 31.48 ;-106.24 
 72274 ;KTUS ;Tucson Int.          ; 32.07 ;-110.56 
-72278 ;KPHX ;Phoenix Az.          ; 33.26 ;-112.01 
+72278 ;KPHX ;Phönix Az.          ; 33.26 ;-112.01 
 72287 ;KONT ;Ontario Int.         ; 34.03 ;-117.36 
 72290 ;KSAN ;San Diego/Lingberg   ; 32.44 ;-117.10 
 72295 ;KLAX ;Los Angeles          ; 33.56 ;-118.24 
@@ -2672,7 +2672,7 @@
 96491 ;---- ;Sandakan             ;  5.54 ; 118.04 
 96741 ;---- ;Jakarta              ; -6.07 ; 106.52 
 96747 ;WIHH ;Jakarta Halim P.     ; -6.15 ; 106.54 
-96749 ;WIII ;Jakarta Soekarno     ; -6.07 ; 106.39 
+96749 ;WIII ;Jakarta Sökarno     ; -6.07 ; 106.39 
 96853 ;---- ;Jogyakarta/Adisuc.   ; -7.47 ; 110.26 
 96933 ;WRSP ;Surabaya/Perak       ; -7.13 ; 112.43 
 96995 ;---- ;Christmas Island     ;-10.27 ; 105.41 
@@ -2696,14 +2696,14 @@
 98753 ;---- ;Davao                ;  7.08 ; 125.39 
 99953 ;---- ;Longboat Key         ; 27.23 ; -82.38 
  A051 ;---- ;Weesby               ; 54.50 ;   9.09 
- A112 ;---- ;Wrixum/Foehr         ; 54.41 ;   8.32 
+ A112 ;---- ;Wrixum/Föhr         ; 54.41 ;   8.32 
  A138 ;---- ;Bordelum             ; 54.38 ;   8.56 
  A159 ;---- ;Eggebek              ; 54.38 ;   9.22 
  A160 ;---- ;Flensburg (Schaeferh ; 54.46 ;   9.23 
  A173 ;---- ;Satrup               ; 54.41 ;   9.38 
  A191 ;---- ;Wagersrott           ; 54.40 ;   9.49 
  A201 ;---- ;Hallig Hooge         ; 54.34 ;   8.31 
- A216 ;---- ;Strucklahnungshoern  ; 54.30 ;   8.49 
+ A216 ;---- ;Strucklahnungshörn  ; 54.30 ;   8.49 
  A226 ;---- ;Hattstedt            ; 54.32 ;   9.02 
  A338 ;---- ;Brekendorfer Moor    ; 54.25 ;   9.36 
  A345 ;---- ;Gross Wittensee      ; 54.24 ;   9.46 
@@ -2711,7 +2711,7 @@
  A397 ;---- ;Grossenbrode         ; 54.22 ;  11.05 
  A411 ;---- ;Krempel              ; 54.19 ;   9.01 
  A443 ;---- ;Ostenfeld (Rendsburg ; 54.19 ;   9.49 
- A473 ;---- ;Koehn                ; 54.20 ;  10.28 
+ A473 ;---- ;Köhn                ; 54.20 ;  10.28 
  A480 ;---- ;Putlos               ; 54.19 ;  10.48 
  A481 ;---- ;Hohwacht             ; 54.19 ;  10.40 
  A483 ;---- ;Wacken               ; 54.01 ;   9.23 
@@ -2733,7 +2733,7 @@
  B158 ;---- ;Steinhagen-Negast    ; 54.15 ;  13.02 
  B203 ;---- ;Bastorf-Kaegsdorf (S ; 54.08 ;  11.40 
  B258 ;---- ;Tribsees             ; 54.05 ;  12.47 
- B308 ;---- ;Kirchdorf/Poel       ; 54.00 ;  11.26 
+ B308 ;---- ;Kirchdorf/Pöl       ; 54.00 ;  11.26 
  B320 ;---- ;Gersdorf             ; 54.05 ;  11.44 
  B334 ;---- ;Gross Lüsewitz      ; 54.04 ;  12.20 
  B335 ;---- ;Kavelsdorf           ; 54.00 ;  12.13 
@@ -2761,7 +2761,7 @@
  B818 ;---- ;Redefin              ; 53.21 ;  11.12 
  B853 ;---- ;Rechlin              ; 53.20 ;  12.43 
  B898 ;---- ;Grambow-Schwennenz   ; 53.23 ;  14.22 
- B926 ;---- ;Malk Goehren         ; 53.13 ;  11.22 
+ B926 ;---- ;Malk Göhren         ; 53.13 ;  11.22 
  B951 ;---- ;Krümmel             ; 53.16 ;  12.43 
 C0014 ;---- ;Harsewinkel          ; 51.58 ;   8.13 
 C0015 ;---- ;Steinhagen           ; 52.01 ;   8.25 
@@ -2788,14 +2788,14 @@ C0073 ;---- ;Bielefeld/Oldentrup  ; 52.01 ;   8.37
  E207 ;---- ;Dollart-Kanalpolder  ; 53.14 ;   7.13 
  E212 ;---- ;Moormerland-Neermoor ; 53.19 ;   7.26 
  E229 ;---- ;Westerstede          ; 53.15 ;   7.56 
- E232 ;---- ;Ovelgoenne           ; 53.23 ;   8.27 
+ E232 ;---- ;Ovelgönne           ; 53.23 ;   8.27 
  E234 ;---- ;Rastede              ; 53.14 ;   8.13 
  E235 ;---- ;Brake                ; 53.21 ;   8.30 
  E246 ;---- ;Schwanewede-Neünkir ; 53.13 ;   8.31 
  E254 ;---- ;Worpswede-Hüttenbus ; 53.17 ;   8.59 
  E267 ;---- ;Bockel               ; 53.12 ;   9.18 
  E273 ;---- ;Rosengarten-Klecken  ; 53.22 ;   9.57 
- E277 ;---- ;Koenigsmoor          ; 53.14 ;   9.39 
+ E277 ;---- ;Königsmoor          ; 53.14 ;   9.39 
 E2834 ;---- ;Rotes Meer           ; 27.32 ;  34.04 
 E2835 ;---- ;Golf Akaba-S         ; 28.25 ;  34.35 
 E2935 ;---- ;Golf Akaba-N         ; 29.15 ;  34.50 
@@ -2809,10 +2809,10 @@ E3331 ;---- ;Delta                ; 33.07 ;  31.21
 E3420 ;---- ;Sw-Kritiko           ; 34.10 ;  20.20 
 E3424 ;---- ;Südl.Kreta          ; 34.02 ;  23.40 
  E342 ;---- ;Ottersberg-Ottersted ; 53.08 ;   9.09 
-E3512 ;---- ;Oestl.Djerba         ; 35.00 ;  11.30 
+E3512 ;---- ;östl.Djerba         ; 35.00 ;  11.30 
 E3514 ;---- ;Melita-Se            ; 35.00 ;  13.30 
 E3517 ;---- ;Sidra                ; 34.37 ;  16.41 
-E3519 ;---- ;Oestl.Tunis          ; 34.51 ;  18.41 
+E3519 ;---- ;östl.Tunis          ; 34.51 ;  18.41 
 E3526 ;---- ;Kreta-Se             ; 34.35 ;  26.10 
 E3530 ;---- ;Rhodos/Zyp.          ; 34.58 ;  30.25 
 E3534 ;---- ;Crusade-N            ; 35.17 ;  34.28 
@@ -2857,7 +2857,7 @@ E4014 ;---- ;Lipari               ; 39.31 ;  14.00
 E4023 ;---- ;Aegaeis-Nw.          ; 39.45 ;  23.00 
 E4026 ;---- ;Thrakico             ; 40.15 ;  26.00 
 E4028 ;---- ;Marmara              ; 40.29 ;  28.29 
- E402 ;---- ;Doerpen              ; 52.57 ;   7.19 
+ E402 ;---- ;Dörpen              ; 52.57 ;   7.19 
 E4103 ;---- ;Baleares-Ne          ; 40.48 ;   2.43 
 E4104 ;---- ;Minorqü             ; 40.31 ;   4.00 
 E4107 ;---- ;Westl.Kor/S          ; 41.25 ;   6.57 
@@ -2880,7 +2880,7 @@ E4316 ;---- ;Zentr.Adria          ; 43.00 ;  15.31
 E4329 ;---- ;Schw.Meer2           ; 42.43 ;  29.14 
  E438 ;---- ;Bassum               ; 52.52 ;   8.42 
 E4413 ;---- ;Adria-Nord           ; 44.07 ;  13.05 
-E4414 ;---- ;Oestl.Ancona         ; 43.30 ;  14.12 
+E4414 ;---- ;östl.Ancona         ; 43.30 ;  14.12 
 E4430 ;---- ;Schw.Meer3           ; 43.34 ;  29.39 
 E4435 ;---- ;Schw.Meer6           ; 43.51 ;  35.15 
  E445 ;---- ;Schwarme             ; 52.55 ;   9.03 
@@ -2899,13 +2899,13 @@ E5101 ;---- ;Themse               ; 51.14 ;   1.29
  E513 ;---- ;Gross Berssen        ; 52.46 ;   7.29 
 E5203 ;---- ;Rheinmündg.         ; 52.00 ;   3.00 
 E5204 ;---- ;Ijmuiden             ; 52.31 ;   3.31 
- E525 ;---- ;Loeningen            ; 52.43 ;   7.45 
+ E525 ;---- ;Löningen            ; 52.43 ;   7.45 
 E5303 ;---- ;Humber               ; 53.16 ;   2.36 
 E5304 ;---- ;Nordsee1             ; 53.49 ;   4.33 
 E5305 ;---- ;Ijsselmeer           ; 52.42 ;   5.24 
 E5307 ;---- ;Ostfr. Küste        ; 53.45 ;   7.00 
 E5311 ;---- ;Lüb. Bucht          ; 54.06 ;  11.12 
-E5312 ;---- ;Ndl.Poel             ; 54.15 ;  11.45 
+E5312 ;---- ;Ndl.Pöl             ; 54.15 ;  11.45 
 E5344 ;---- ;Baltrum              ; 53.44 ;   7.23 
 E5401 ;---- ;Humber-W             ; 53.31 ;   1.00 
 E5403 ;---- ;Dogger-Süd          ; 54.00 ;   3.00 
@@ -2926,18 +2926,18 @@ E5504 ;---- ;Entenschn.           ; 55.19 ;   3.52
 E5506 ;---- ;Nordsee3             ; 55.30 ;   5.58 
 E5507 ;---- ;Nordw.Sylt           ; 55.28 ;   7.17 
 E5508 ;---- ;Nordfr.Kü.          ; 54.42 ;   8.00 
-E5510 ;---- ;Flensb.Foer.         ; 54.48 ;  10.12 
+E5510 ;---- ;Flensb.För.         ; 54.48 ;  10.12 
 E5511 ;---- ;Belte/Sund           ; 55.30 ;  10.44 
 E5512 ;---- ;Fehmarnbelt          ; 54.36 ;  11.18 
 E5513 ;---- ;Ndl.Rügen           ; 55.00 ;  13.24 
-E5517 ;---- ;Oestl.Bornholm       ; 55.29 ;  16.31 
+E5517 ;---- ;östl.Bornholm       ; 55.29 ;  16.31 
 E5519 ;---- ;Ndl.Danzig           ; 55.12 ;  19.00 
 E5543 ;---- ;Iset-Meer22          ; 54.37 ;  12.38 
 E5606 ;---- ;Fischer-Süd         ; 56.29 ;   6.15 
 E5611 ;---- ;Kattegat             ; 56.29 ;  10.46 
-E5612 ;---- ;Ndl.Moen             ; 55.12 ;  12.45 
+E5612 ;---- ;Ndl.Mön             ; 55.12 ;  12.45 
 E5613 ;---- ;Kattegat-S           ; 56.00 ;  11.42 
-E5614 ;---- ;Hanoe-Bucht-W        ; 55.30 ;  14.29 
+E5614 ;---- ;Hanö-Bucht-W        ; 55.30 ;  14.29 
 E5615 ;---- ;Ndl.Bornholm         ; 55.45 ;  15.15 
 E5616 ;---- ;Kalmar-Sund-S        ; 56.12 ;  16.12 
 E5618 ;---- ;Se-Ostsee            ; 56.11 ;  17.50 
@@ -2959,13 +2959,13 @@ E5824 ;---- ;Rigai.Meerb.         ; 57.45 ;  23.30
 E5902 ;---- ;Viking-S             ; 58.45 ;   1.31 
 E5910 ;---- ;Oslofjord            ; 58.45 ;  10.29 
 E5917 ;---- ;Sdl.Stockholm        ; 58.30 ;  17.29 
-E5919 ;---- ;Oestl.Stockholm      ; 59.00 ;  19.00 
-E5922 ;---- ;Westl.Oesel          ; 58.45 ;  21.31 
+E5919 ;---- ;östl.Stockholm      ; 59.00 ;  19.00 
+E5922 ;---- ;Westl.ösel          ; 58.45 ;  21.31 
 E6001 ;---- ;Viking               ; 60.05 ;   0.47 
 E6005 ;---- ;Utsira-Nord          ; 60.20 ;   4.47 
 E6019 ;---- ;Sdl.Aland            ; 59.42 ;  17.18 
  E601 ;---- ;Ringe-Grossringe     ; 52.36 ;   6.54 
-E6021 ;---- ;Noerdl.Osts.         ; 59.56 ;  20.54 
+E6021 ;---- ;Nördl.Osts.         ; 59.56 ;  20.54 
 E6024 ;---- ;Finn.Meerb.-W        ; 59.36 ;  24.00 
 E6026 ;---- ;Finn.Meerb.          ; 60.00 ;  26.00 
 E6104 ;---- ;Utvar                ; 61.00 ;   4.00 
@@ -3020,7 +3020,7 @@ E7708 ;---- ;Global1              ; 54.30 ;   6.22
  E818 ;---- ;Bevern               ; 51.51 ;   9.30 
  E835 ;---- ;Eimen-Vorwohle       ; 51.53 ;   9.44 
  E839 ;---- ;Moringen-Lutterbeck  ; 51.43 ;   9.50 
- E857 ;---- ;Northeim-Stoeckheim  ; 51.45 ;   9.57 
+ E857 ;---- ;Northeim-Stöckheim  ; 51.45 ;   9.57 
  E858 ;---- ;Northeim-Imbshausen  ; 51.46 ;  10.02 
  E864 ;---- ;Seesen               ; 51.54 ;  10.11 
  E871 ;---- ;Liebenburg-Othfresen ; 52.01 ;  10.24 
@@ -3065,14 +3065,14 @@ E7708 ;---- ;Global1              ; 54.30 ;   6.22
  F461 ;---- ;Rüdersdorf          ; 52.28 ;  13.46 
  F470 ;---- ;Strausberg           ; 52.35 ;  13.56 
  F475 ;---- ;Müncheberg          ; 52.31 ;  14.07 
- F508 ;---- ;Boecke               ; 52.18 ;  12.24 
+ F508 ;---- ;Böcke               ; 52.18 ;  12.24 
  F518 ;---- ;Brandenburg/Havel    ; 52.25 ;  12.34 
  F520 ;---- ;Gross Kreutz         ; 52.24 ;  12.47 
  F537 ;---- ;Fahlhorst            ; 52.18 ;  13.11 
  F545 ;---- ;Thyrow               ; 52.15 ;  13.14 
  F598 ;---- ;Pohlitz              ; 52.11 ;  14.34 
  F618 ;---- ;Flaeming             ; 52.02 ;  12.36 
- F620 ;---- ;Brück-Goemnigk      ; 52.10 ;  12.44 
+ F620 ;---- ;Brück-Gömnigk      ; 52.10 ;  12.44 
  F635 ;---- ;Felgentreu           ; 52.06 ;  13.00 
  F660 ;---- ;Münchehofe          ; 52.09 ;  13.50 
  F681 ;---- ;Neu Madlitz          ; 52.22 ;  14.15 
@@ -3186,9 +3186,9 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  G207 ;---- ;Poppenholz           ; 50.11 ;  11.27 
  G208 ;---- ;Ebertshausen         ; 50.08 ;  10.21 
  G210 ;---- ;Bad Staffelstein     ; 50.07 ;  11.00 
- G211 ;---- ;Schoellkrippen       ; 50.06 ;   9.15 
+ G211 ;---- ;Schöllkrippen       ; 50.06 ;   9.15 
  G213 ;---- ;Braunersgrün        ; 50.05 ;  12.06 
- G214 ;---- ;Koeslau              ; 50.04 ;  10.40 
+ G214 ;---- ;Köslau              ; 50.04 ;  10.40 
  G216 ;---- ;Grossziegenfeld      ; 50.01 ;  11.10 
  G219 ;---- ;Wiesengiech          ; 49.58 ;  10.59 
  G220 ;---- ;Steinfeld            ; 49.57 ;   9.40 
@@ -3198,7 +3198,7 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  G226 ;---- ;Aufsess              ; 49.54 ;  11.14 
  G228 ;---- ;Kemnath              ; 49.53 ;  11.53 
  G229 ;---- ;Seligenstadt         ; 49.51 ;  10.06 
- G231 ;---- ;Veitshoechheim       ; 49.50 ;   9.53 
+ G231 ;---- ;Veitshöchheim       ; 49.50 ;   9.53 
  G235 ;---- ;Konnersreuth         ; 49.50 ;  12.15 
  G237 ;---- ;Schwarzenau          ; 49.48 ;  10.13 
  G240 ;---- ;Gerbrunn             ; 49.47 ;  10.01 
@@ -3207,13 +3207,13 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  G244 ;---- ;Randersacker         ; 49.45 ;   9.59 
  G246 ;---- ;Iphofen              ; 49.43 ;  10.16 
  G247 ;---- ;Bürgstadt           ; 49.43 ;   9.17 
- G249 ;---- ;Hoechstadt A.D. Aisc ; 49.42 ;  10.51 
+ G249 ;---- ;Höchstadt A.D. Aisc ; 49.42 ;  10.51 
  G250 ;---- ;Dietzhof             ; 49.42 ;  11.10 
  G253 ;---- ;Hiltpoltstein        ; 49.40 ;  11.19 
  G255 ;---- ;Heppdiel             ; 49.40 ;   9.22 
  G256 ;---- ;Eürhausen           ; 49.37 ;   9.57 
  G258 ;---- ;Edelsfeld            ; 49.35 ;  11.42 
- G259 ;---- ;Soellitz             ; 49.32 ;  12.14 
+ G259 ;---- ;Söllitz             ; 49.32 ;  12.14 
  G261 ;---- ;Kaubenheim           ; 49.32 ;  10.28 
  G262 ;---- ;Neuherberg           ; 49.31 ;  10.17 
  G265 ;---- ;Greimersdorf         ; 49.28 ;  10.50 
@@ -3225,15 +3225,15 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  G277 ;---- ;Kitzenried           ; 49.18 ;  12.25 
  G279 ;---- ;Schattenhof          ; 49.18 ;  10.59 
  G280 ;---- ;Sommertshof          ; 49.16 ;  11.40 
- G283 ;---- ;Roeckersbühl        ; 49.14 ;  11.22 
- G285 ;---- ;Poesing              ; 49.14 ;  12.34 
+ G283 ;---- ;Röckersbühl        ; 49.14 ;  11.22 
+ G285 ;---- ;Pösing              ; 49.14 ;  12.34 
  G286 ;---- ;Obersteinbach        ; 49.13 ;  10.57 
  G294 ;---- ;Eiserszell           ; 49.03 ;  12.36 
  G295 ;---- ;Eiersdorf            ; 49.03 ;  11.50 
  G297 ;---- ;Frankenhofen         ; 49.02 ;  10.28 
  G298 ;---- ;Sarching             ; 49.01 ;  12.14 
  G300 ;---- ;Steinach             ; 48.59 ;  12.37 
- G301 ;---- ;Koefering            ; 48.57 ;  12.12 
+ G301 ;---- ;Köfering            ; 48.57 ;  12.12 
  G303 ;---- ;Kirchberg Im Wald    ; 48.54 ;  13.11 
  G306 ;---- ;Wallerstein          ; 48.53 ;  10.30 
  G307 ;---- ;Kaltenberg           ; 48.51 ;  12.03 
@@ -3252,7 +3252,7 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  G333 ;---- ;Hüll                ; 48.36 ;  11.41 
  G334 ;---- ;Fraünriedhausen     ; 48.36 ;  10.24 
  G337 ;---- ;Kinzesberg           ; 48.35 ;  13.41 
- G339 ;---- ;Schoenbrunn          ; 48.34 ;  12.12 
+ G339 ;---- ;Schönbrunn          ; 48.34 ;  12.12 
  G340 ;---- ;Ainertshofen         ; 48.31 ;  11.05 
  G342 ;---- ;Weissingen           ; 48.27 ;  10.09 
  G343 ;---- ;Engersdorf           ; 48.27 ;  12.38 
@@ -3277,12 +3277,12 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  G384 ;---- ;Nilling              ; 48.02 ;  12.49 
  G385 ;---- ;Rothenfeld           ; 47.58 ;  11.13 
  G387 ;---- ;Lautrach             ; 47.54 ;  10.07 
- G391 ;---- ;Obersoechering       ; 47.45 ;  11.13 
- G394 ;---- ;Schoenau             ; 47.35 ;   9.41 
+ G391 ;---- ;Obersöchering       ; 47.45 ;  11.13 
+ G394 ;---- ;Schönau             ; 47.35 ;   9.41 
  G396 ;---- ;Streitelsfingen      ; 47.34 ;   9.43 
  G397 ;---- ;Schwand              ; 47.34 ;   9.39 
  G401 ;---- ;Bollberg             ; 50.53 ;  11.43 
- G402 ;---- ;Boesleben            ; 50.50 ;  11.04 
+ G402 ;---- ;Bösleben            ; 50.50 ;  11.04 
  G403 ;---- ;Burkersdorf          ; 50.39 ;  11.53 
  G406 ;---- ;Dobitschen           ; 50.56 ;  12.19 
  G407 ;---- ;Dornburg             ; 51.00 ;  11.40 
@@ -3295,7 +3295,7 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  G417 ;---- ;Kindelbrück         ; 51.15 ;  11.06 
  G418 ;---- ;Kirchengel           ; 51.17 ;  10.55 
  G419 ;---- ;Kutzleben            ; 51.12 ;  10.52 
- G420 ;---- ;Moenchpfiffel        ; 51.23 ;  11.23 
+ G420 ;---- ;Mönchpfiffel        ; 51.23 ;  11.23 
  G421 ;---- ;Oberweissbach        ; 50.35 ;  11.08 
  G422 ;---- ;Schlossvippach, Krei ; 51.06 ;  11.09 
  G423 ;---- ;Straussfurt, Kreis S ; 51.10 ;  10.58 
@@ -3313,12 +3313,12 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  H012 ;---- ;Rahden-Varl          ; 52.27 ;   8.35 
  H027 ;---- ;Petershagen          ; 52.23 ;   9.01 
  H058 ;---- ;Steinfurt-Burgsteinf ; 52.08 ;   7.19 
- H061 ;---- ;Hoerstel             ; 52.15 ;   7.38 
+ H061 ;---- ;Hörstel             ; 52.15 ;   7.38 
  H069 ;---- ;Ladbergen            ; 52.07 ;   7.42 
  H075 ;---- ;Habichtswald         ; 52.14 ;   7.52 
  H081 ;---- ;Espelkamp-Isenstedt  ; 52.21 ;   8.39 
  H097 ;---- ;Steinegge-Exter      ; 52.09 ;   8.48 
- H119 ;---- ;Coesfeld             ; 51.58 ;   7.10 
+ H119 ;---- ;Cösfeld             ; 51.58 ;   7.10 
  H142 ;---- ;Lienen-Kattenvenne   ; 52.07 ;   7.52 
  H145 ;---- ;Ostbevern-Schirlheid ; 52.01 ;   7.51 
  H170 ;---- ;Enger                ; 52.09 ;   8.31 
@@ -3344,7 +3344,7 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  H372 ;---- ;Delbrück            ; 51.47 ;   8.34 
  H375 ;---- ;Lichtenau            ; 51.37 ;   8.54 
  H376 ;---- ;Salzkotten           ; 51.43 ;   8.35 
- H377 ;---- ;Lippstadt-Boekenfoer ; 51.38 ;   8.23 
+ H377 ;---- ;Lippstadt-Bökenför ; 51.38 ;   8.23 
  H379 ;---- ;Lohme-Alme           ; 51.38 ;   8.44 
  H391 ;---- ;Brakel               ; 51.43 ;   9.10 
  H401 ;---- ;Geldern-Walbeck      ; 51.30 ;   6.14 
@@ -3354,22 +3354,22 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  H423 ;---- ;Altenessen           ; 51.30 ;   6.58 
  H432 ;---- ;Bochum               ; 51.29 ;   7.16 
  H443 ;---- ;Waltrop-Abdinghof    ; 51.36 ;   7.24 
- H450 ;---- ;Froendenberg-Hohenhe ; 51.29 ;   7.47 
- H456 ;---- ;Ostoenner Bach       ; 51.32 ;   7.59 
+ H450 ;---- ;Fröndenberg-Hohenhe ; 51.29 ;   7.47 
+ H456 ;---- ;Ostönner Bach       ; 51.32 ;   7.59 
  H460 ;---- ;Sassendorf, Bad-Beus ; 51.32 ;   8.11 
  H475 ;---- ;Rüthen              ; 51.30 ;   8.26 
  H477 ;---- ;Wünnenberg-Eilern   ; 51.32 ;   8.47 
  H483 ;---- ;Ottensgrund          ; 51.34 ;   8.45 
  H492 ;---- ;Borgentreich         ; 51.34 ;   9.14 
  H512 ;---- ;Nettetal-Hülst      ; 51.18 ;   6.12 
- H522 ;---- ;Toenisvorst          ; 51.17 ;   6.26 
+ H522 ;---- ;Tönisvorst          ; 51.17 ;   6.26 
  H528 ;---- ;Holzbüttgen         ; 51.13 ;   6.39 
  H542 ;---- ;Gevelsberg-Oberb.    ; 51.20 ;   7.20 
  H543 ;---- ;Breckerfeld-Wengeber ; 51.15 ;   7.28 
  H545 ;---- ;Oberbarmen           ; 51.19 ;   7.16 
  H547 ;---- ;Buchenhofen          ; 51.13 ;   7.07 
  H554 ;---- ;Nahmer               ; 51.19 ;   7.34 
- H556 ;---- ;Roelveder Mühle     ; 51.17 ;   7.36 
+ H556 ;---- ;Rölveder Mühle     ; 51.17 ;   7.36 
  H566 ;---- ;Menden_Lendringsen   ; 51.24 ;   7.50 
  H568 ;---- ;Neünrade-Blintrop   ; 51.17 ;   7.51 
  H572 ;---- ;Arnsberg-Neheim      ; 51.28 ;   7.59 
@@ -3392,14 +3392,14 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  H695 ;---- ;Medebach-Berge       ; 51.10 ;   8.43 
  H718 ;---- ;Jülich (Klaeranlage ; 50.56 ;   6.20 
  H721 ;---- ;Bedburg-Weiler Hohen ; 51.01 ;   6.31 
- H744 ;---- ;Koeln-Stammheim      ; 50.59 ;   6.59 
+ H744 ;---- ;Köln-Stammheim      ; 50.59 ;   6.59 
  H746 ;---- ;Moitzfeld            ; 50.58 ;   7.11 
- H755 ;---- ;Overath-Boeke        ; 50.58 ;   7.17 
+ H755 ;---- ;Overath-Böke        ; 50.58 ;   7.17 
  H764 ;---- ;Rothe Furth          ; 51.05 ;   7.19 
  H767 ;---- ;Nümbrecht Auf Dem L ; 50.55 ;   7.33 
- H768 ;---- ;Moenchengladbach-Hil ; 51.08 ;   6.22 
+ H768 ;---- ;Mönchengladbach-Hil ; 51.08 ;   6.22 
  H775 ;---- ;Eckenhagen           ; 50.58 ;   7.43 
- H777 ;---- ;Wenden-Doernscheid   ; 50.56 ;   7.51 
+ H777 ;---- ;Wenden-Dörnscheid   ; 50.56 ;   7.51 
  H789 ;---- ;Breitenbachtalsperre ; 50.59 ;   8.05 
  H791 ;---- ;Berleburg, Bad-Arfel ; 51.01 ;   8.26 
  H795 ;---- ;Bad Berleburg-St Nze ; 50.59 ;   8.22 
@@ -3420,7 +3420,7 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  J623 ;---- ;Differten            ; 49.14 ;   6.46 
  J702 ;---- ;Perl-Nennig          ; 49.32 ;   6.23 
  J709 ;---- ;Merzig               ; 49.28 ;   6.38 
- J721 ;---- ;Loesterbach Süd     ; 49.37 ;   6.56 
+ J721 ;---- ;Lösterbach Süd     ; 49.37 ;   6.56 
  J728 ;---- ;Weiskirchen/Saar     ; 49.33 ;   6.49 
  J731 ;---- ;Nohfelden-Gonnesweil ; 49.34 ;   7.04 
  J736 ;---- ;Baltersweiler        ; 49.29 ;   7.10 
@@ -3445,9 +3445,9 @@ F9788 ;VTBU ;Rayong/U-Tapao Patt. ; 12.41 ; 101.00
  K101 ;---- ;Steinborn            ; 50.04 ;   6.37 
 K1060 ;---- ;Aurich               ; 53.27 ;   7.28 
 K1083 ;---- ;Borkum               ; 53.34 ;   6.45 
-K1091 ;---- ;Doerpen              ; 52.59 ;   7.22 
+K1091 ;---- ;Dörpen              ; 52.59 ;   7.22 
 K1115 ;---- ;Gelsenkirchen        ; 51.30 ;   7.06 
-K1140 ;---- ;Loeningen            ; 52.45 ;   7.45 
+K1140 ;---- ;Löningen            ; 52.45 ;   7.45 
 K1161 ;---- ;Bochum               ; 51.29 ;   7.16 
 K1170 ;---- ;Solingen             ; 51.09 ;   7.05 
 K1171 ;---- ;Wiesdorf             ; 51.01 ;   6.59 
@@ -3456,7 +3456,7 @@ K1176 ;---- ;Kleve                ; 51.46 ;   6.06
 K1188 ;---- ;Duisburg             ; 51.28 ;   6.44 
  K130 ;---- ;Sinzig               ; 50.32 ;   7.11 
  K132 ;---- ;Sinzig               ; 50.33 ;   7.16 
-K1407 ;---- ;Wyk/Foehr            ; 54.42 ;   8.34 
+K1407 ;---- ;Wyk/Föhr            ; 54.42 ;   8.34 
 K1445 ;---- ;Heide/Holstein       ; 54.13 ;   9.06 
 K1481 ;---- ;Elsfleth             ; 53.14 ;   8.28 
 K1484 ;---- ;Glückstadt          ; 53.48 ;   9.26 
@@ -3478,15 +3478,15 @@ K1599 ;---- ;Bad Berleburg        ; 50.59 ;   8.22
  K164 ;---- ;Kannenbaecker Land   ; 50.27 ;   7.44 
  K169 ;---- ;Grenzau              ; 50.27 ;   7.39 
 K1705 ;---- ;Ostenfeld            ; 54.19 ;   9.48 
- K170 ;---- ;Hoehr-Grenzhausen    ; 50.26 ;   7.40 
+ K170 ;---- ;Höhr-Grenzhausen    ; 50.26 ;   7.40 
  K172 ;---- ;Selters, Westerwaldk ; 50.31 ;   7.44 
  K191 ;---- ;Westerburg/Rhlpf.    ; 50.33 ;   7.58 
-K2107 ;---- ;Voelklingen          ; 49.16 ;   6.52 
+K2107 ;---- ;Völklingen          ; 49.16 ;   6.52 
  K210 ;---- ;Schneifelforsthaus   ; 50.17 ;   6.25 
  K212 ;---- ;Roth Bei Prüm       ; 50.18 ;   6.23 
  K219 ;---- ;Lissendorf           ; 50.19 ;   6.37 
 K2204 ;---- ;Jülich              ; 50.55 ;   6.25 
-K2221 ;---- ;Koeln (Botan.Gart.)  ; 50.58 ;   6.58 
+K2221 ;---- ;Köln (Botan.Gart.)  ; 50.58 ;   6.58 
 K2245 ;---- ;Bad Neünahr-Ahrwl.  ; 50.32 ;   7.05 
 K2247 ;---- ;Neuwied-Wollendorf   ; 50.27 ;   7.26 
 K2259 ;---- ;Mayen                ; 50.20 ;   7.14 
@@ -3518,7 +3518,7 @@ K2635 ;---- ;Worms                ; 49.38 ;   8.23
 K2637 ;---- ;Gelnhausen           ; 50.12 ;   9.11 
 K2644 ;---- ;Waldems              ; 50.16 ;   8.21 
 K2646 ;---- ;Limburg              ; 50.25 ;   8.04 
-K2649 ;---- ;Koenigstein/Ts.      ; 50.11 ;   8.29 
+K2649 ;---- ;Königstein/Ts.      ; 50.11 ;   8.29 
  K265 ;---- ;Ochtendung           ; 50.20 ;   7.25 
 K2667 ;---- ;Beerfelden           ; 49.34 ;   8.58 
  K266 ;---- ;Moseltalbrücke      ; 50.19 ;   7.29 
@@ -3562,7 +3562,7 @@ K2832 ;---- ;Tauberbischofsheim   ; 49.37 ;   9.41
 K2868 ;---- ;Reutlingen-Betzing.  ; 48.30 ;   9.11 
 K2890 ;---- ;Rastatt              ; 48.52 ;   8.11 
  K290 ;---- ;Eppenrod/Bornbach    ; 50.25 ;   7.56 
-K2913 ;---- ;Boeblingen           ; 48.41 ;   8.58 
+K2913 ;---- ;Böblingen           ; 48.41 ;   8.58 
 K2920 ;---- ;Herrenberg           ; 48.36 ;   8.53 
 K2923 ;---- ;Rottenburg           ; 48.29 ;   8.57 
 K2932 ;---- ;Tuttlingen           ; 48.01 ;   8.49 
@@ -3585,7 +3585,7 @@ K3384 ;---- ;Meissen              ; 51.09 ;  13.27
 K3404 ;---- ;Sondershausen        ; 51.22 ;  10.54 
 K3406 ;---- ;Bad Frankenhausen/Ky ; 51.21 ;  11.06 
 K3414 ;---- ;Rastenberg           ; 51.11 ;  11.25 
- K341 ;---- ;Laubacher Hoehe      ; 50.14 ;   7.04 
+ K341 ;---- ;Laubacher Höhe      ; 50.14 ;   7.04 
  K354 ;---- ;Kail                 ; 50.11 ;   7.14 
  K376 ;---- ;Gondershausen        ; 50.10 ;   7.30 
  K380 ;---- ;Oberbachheim         ; 50.15 ;   7.44 
@@ -3615,7 +3615,7 @@ K4091 ;---- ;Uffenheim            ; 49.32 ;  10.14
 K4093 ;---- ;Rothenburg Odt.      ; 49.23 ;  10.11 
 K4100 ;---- ;Ellwangen/Jagst      ; 48.58 ;  10.08 
 K4102 ;---- ;Heidenheim           ; 48.40 ;  10.08 
-K4105 ;---- ;Noerdlingen          ; 48.51 ;  10.30 
+K4105 ;---- ;Nördlingen          ; 48.51 ;  10.30 
 K4108 ;---- ;Eichstaett           ; 48.54 ;  11.10 
 K4116 ;---- ;Altomünster         ; 48.23 ;  11.15 
 K4130 ;---- ;Krumbach-Edenhausen  ; 48.15 ;  10.25 
@@ -3623,7 +3623,7 @@ K4138 ;---- ;Isny                 ; 47.41 ;  10.03
 K4140 ;---- ;Oberstaufen          ; 47.34 ;  10.02 
 K4149 ;---- ;Kaufbeuren           ; 47.53 ;  10.36 
 K4157 ;---- ;Mittenwald           ; 47.27 ;  11.16 
-K4169 ;---- ;Bad Toelz            ; 47.47 ;  11.33 
+K4169 ;---- ;Bad Tölz            ; 47.47 ;  11.33 
 K4171 ;---- ;Ebersberg            ; 48.05 ;  11.57 
 K4172 ;---- ;Holzkirchen/Obb.     ; 47.53 ;  11.42 
 K4179 ;---- ;Kreuth               ; 47.39 ;  11.45 
@@ -3639,7 +3639,7 @@ K4244 ;---- ;Lobenstein           ; 50.27 ;  11.38
 K4402 ;---- ;Freiberg             ; 50.56 ;  13.20 
 K4408 ;---- ;Bad Gottleuba        ; 50.51 ;  13.56 
  K440 ;---- ;Manderscheid         ; 50.06 ;   6.48 
-K4420 ;---- ;Greiz-Doelau         ; 50.37 ;  12.10 
+K4420 ;---- ;Greiz-Dölau         ; 50.37 ;  12.10 
  K442 ;---- ;Dreis-Brück         ; 50.16 ;   6.47 
  K445 ;---- ;Flussbach            ; 50.01 ;   6.56 
  K446 ;---- ;Wittlich             ; 49.58 ;   6.56 
@@ -3682,7 +3682,7 @@ K4570 ;---- ;Brotjacklriegel      ; 48.49 ;  13.13
  K571 ;---- ;Bingen-Gaulsheim     ; 49.58 ;   7.58 
  K582 ;---- ;Mainz (Dlr)          ; 49.58 ;   8.14 
  K584 ;---- ;Mainz (Zdf)          ; 49.58 ;   8.13 
- K587 ;---- ;Woerrstadt           ; 49.51 ;   8.09 
+ K587 ;---- ;Wörrstadt           ; 49.51 ;   8.09 
  K588 ;---- ;Rommersheim          ; 49.49 ;   8.07 
  K589 ;---- ;Hahnheim             ; 49.52 ;   8.14 
  K597 ;---- ;Nierstein            ; 49.52 ;   8.20 
@@ -3696,7 +3696,7 @@ K4570 ;---- ;Brotjacklriegel      ; 48.49 ;  13.13
  K626 ;---- ;Hermeskeil           ; 49.42 ;   7.02 
  K630 ;---- ;Dienstweiler         ; 49.38 ;   7.12 
  K633 ;---- ;Hüttgeswasen        ; 49.44 ;   7.08 
- K642 ;---- ;Niederwoerssesbach   ; 49.46 ;   7.20 
+ K642 ;---- ;Niederwörssesbach   ; 49.46 ;   7.20 
  K650 ;---- ;Kirn                 ; 49.47 ;   7.29 
  K666 ;---- ;Bayerfeld-Steckweile ; 49.42 ;   7.50 
  K670 ;---- ;Pleisweiler-Oberhofe ; 49.07 ;   8.01 
@@ -3711,12 +3711,12 @@ K4570 ;---- ;Brotjacklriegel      ; 48.49 ;  13.13
  K744 ;---- ;Kusel (Klaeranlage)  ; 49.32 ;   7.26 
  K747 ;---- ;Henschtal            ; 49.28 ;   7.25 
  K748 ;---- ;Martinsh He          ; 49.22 ;   7.28 
- K755 ;---- ;Einoellen            ; 49.37 ;   7.38 
+ K755 ;---- ;Einöllen            ; 49.37 ;   7.38 
  K756 ;---- ;Frankelbach          ; 49.31 ;   7.39 
- K761 ;---- ;Doerrmoschel-Felsber ; 49.36 ;   7.44 
+ K761 ;---- ;Dörrmoschel-Felsber ; 49.36 ;   7.44 
  K762 ;---- ;Ruppertsecken        ; 49.39 ;   7.53 
  K763 ;---- ;Eckelsheim (Villa Ba ; 49.47 ;   7.59 
- K764 ;---- ;Homberg-Schoenborner ; 49.38 ;   7.30 
+ K764 ;---- ;Homberg-Schönborner ; 49.38 ;   7.30 
  K767 ;---- ;Enkenbach            ; 49.32 ;   7.53 
  K768 ;---- ;Schorlenberg         ; 49.28 ;   7.55 
  K784 ;---- ;Grünstadt           ; 49.34 ;   8.11 
@@ -3747,7 +3747,7 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  L101 ;---- ;Willingen/Hochsaürl ; 51.17 ;   8.35 
  L112 ;---- ;Vasbeck              ; 51.23 ;   8.54 
  L113 ;---- ;Korbach-Rhena        ; 51.17 ;   8.47 
- L119 ;---- ;Hof Lauterbach, Voeh ; 51.13 ;   8.56 
+ L119 ;---- ;Hof Lauterbach, Vöh ; 51.13 ;   8.56 
  L121 ;---- ;Twistetal-Mühlhaus. ; 51.20 ;   8.55 
  L125 ;---- ;Waldeck-Alraft       ; 51.14 ;   8.58 
  L130 ;---- ;Arolsen-Landau       ; 51.20 ;   9.05 
@@ -3758,7 +3758,7 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  L201 ;---- ;Battenberg-Hof Karls ; 51.04 ;   8.32 
  L215 ;---- ;Frankenberg-Geismar  ; 51.05 ;   8.53 
  L217 ;---- ;Burgwald-Bottendorf  ; 51.02 ;   8.49 
- L222 ;---- ;Voehl-Buchenberg     ; 51.10 ;   8.52 
+ L222 ;---- ;Vöhl-Buchenberg     ; 51.10 ;   8.52 
  L242 ;---- ;Am Scharfenstein     ; 51.11 ;   9.24 
  L244 ;---- ;Gudensberg           ; 51.10 ;   9.22 
  L245 ;---- ;Wabern-Hebel         ; 51.04 ;   9.23 
@@ -3771,9 +3771,9 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  L291 ;---- ;Eschwege             ; 51.11 ;  10.04 
  L292 ;---- ;Eschwege-Eltmannshau ; 51.11 ;   9.59 
  L299 ;---- ;Herleshausen-Archfel ; 51.02 ;  10.09 
- L312 ;---- ;Wetter/Hessen-Amoena ; 50.55 ;   8.41 
+ L312 ;---- ;Wetter/Hessen-Amöna ; 50.55 ;   8.41 
  L314 ;---- ;Angelburg-Frechenhau ; 50.49 ;   8.26 
- L319 ;---- ;Coelbe               ; 50.51 ;   8.46 
+ L319 ;---- ;Cölbe               ; 50.51 ;   8.46 
  L340 ;---- ;Gilserberg-Moischeid ; 50.58 ;   9.03 
  L353 ;---- ;Alsfeld              ; 50.45 ;   9.15 
  L355 ;---- ;Neukirchen-Hauptschw ; 50.53 ;   9.25 
@@ -3782,22 +3782,22 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  L409 ;---- ;Driedorf             ; 50.38 ;   8.11 
  L411 ;---- ;Dillenburg           ; 50.44 ;   8.16 
  L414 ;---- ;Haiger               ; 50.45 ;   8.13 
- L442 ;---- ;Amoeneburg-Rüdighei ; 50.47 ;   8.57 
+ L442 ;---- ;Amöneburg-Rüdighei ; 50.47 ;   8.57 
  L463 ;---- ;Alsfeld              ; 50.46 ;   9.16 
  L464 ;---- ;Alsfeld-Eifa         ; 50.44 ;   9.20 
  L474 ;---- ;Rimberg              ; 50.48 ;   9.29 
  L483 ;---- ;Haunetal-Wehrda      ; 50.44 ;   9.40 
  L505 ;---- ;Waldbrunn-Lahr       ; 50.31 ;   8.08 
- L511 ;---- ;Loehnberg-Obersh.    ; 50.34 ;   8.14 
+ L511 ;---- ;Löhnberg-Obersh.    ; 50.34 ;   8.14 
  L521 ;---- ;Asslar Klein-Altenst ; 50.35 ;   8.28 
  L542 ;---- ;Homberg-Ohm          ; 50.39 ;   9.00 
  L543 ;---- ;Gr Nberg             ; 50.35 ;   8.59 
  L555 ;---- ;Schotten             ; 50.29 ;   9.07 
- L561 ;---- ;Lautertal-Hoergenau  ; 50.35 ;   9.17 
+ L561 ;---- ;Lautertal-Hörgenau  ; 50.35 ;   9.17 
  L562 ;---- ;Freiensteinau        ; 50.26 ;   9.24 
  L582 ;---- ;Petersberg-Marbach   ; 50.37 ;   9.43 
  L585 ;---- ;Fulda                ; 50.32 ;   9.41 
- L592 ;---- ;Tann/Rhoen           ; 50.38 ;  10.01 
+ L592 ;---- ;Tann/Rhön           ; 50.38 ;  10.01 
  L595 ;---- ;Gersfeld_(Rh N)-Dalh ; 50.25 ;   9.50 
  L602 ;---- ;Runkel-Ennerich      ; 50.23 ;   8.08 
  L612 ;---- ;Weilmünster         ; 50.26 ;   8.23 
@@ -3808,7 +3808,7 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  L641 ;---- ;Echzell Schwalheim   ; 50.24 ;   8.54 
  L643 ;---- ;Nidda-Kl Ranlage     ; 50.24 ;   8.59 
  L648 ;---- ;Altenstadt           ; 50.19 ;   8.56 
- L652 ;---- ;Gedern-Schoenhausen  ; 50.24 ;   9.13 
+ L652 ;---- ;Gedern-Schönhausen  ; 50.24 ;   9.13 
  L678 ;---- ;Schl Chtern-Herolz   ; 50.20 ;   9.33 
  L684 ;---- ;Thalaubach           ; 50.26 ;   9.45 
  L685 ;---- ;Grebenstein          ; 51.27 ;   9.25 
@@ -3832,11 +3832,11 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  L841 ;---- ;Frankfurt Westend    ; 50.08 ;   8.40 
  L850 ;---- ;Mühlheim/Main       ; 50.08 ;   8.49 
  L857 ;---- ;Seligenstadt Ab      ; 50.02 ;   8.56 
- L858 ;---- ;Markoebel            ; 50.14 ;   8.57 
+ L858 ;---- ;Marköbel            ; 50.14 ;   8.57 
  L865 ;---- ;Gross-Gerau-Wallerst ; 49.55 ;   8.27 
  L886 ;---- ;Darmstadt            ; 49.53 ;   8.41 
  L889 ;---- ;Rossdorf Darmstadt   ; 49.51 ;   8.47 
- L891 ;---- ;Roedermark-Ober-Rode ; 49.59 ;   8.50 
+ L891 ;---- ;Rödermark-Ober-Rode ; 49.59 ;   8.50 
  L892 ;---- ;Reinhardshagen-Vaake ; 51.29 ;   9.37 
  L894 ;---- ;Schaafheim-Schlierb. ; 49.55 ;   8.58 
  L912 ;---- ;Allmendfeld          ; 49.46 ;   8.31 
@@ -3859,11 +3859,11 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  M301 ;---- ;Südeichsfeld-Wendeh ; 51.10 ;  10.15 
  M348 ;---- ;Dachwig              ; 51.04 ;  10.52 
  M357 ;---- ;Alperstedt           ; 51.06 ;  11.03 
- M403 ;---- ;Hoerschel            ; 51.01 ;  10.13 
+ M403 ;---- ;Hörschel            ; 51.01 ;  10.13 
  M405 ;---- ;Moorgrund-Graefendor ; 50.50 ;  10.15 
- M412 ;---- ;Hoerselberg-Hainich- ; 51.01 ;  10.31 
+ M412 ;---- ;Hörselberg-Hainich- ; 51.01 ;  10.31 
  M439 ;---- ;Berka, Bad (Flugplat ; 50.54 ;  11.16 
- M448 ;---- ;Weimar-Schoendorf    ; 51.01 ;  11.21 
+ M448 ;---- ;Weimar-Schöndorf    ; 51.01 ;  11.21 
  M473 ;---- ;Crossen/Elster-Nicke ; 50.59 ;  12.00 
  M480 ;---- ;Meuselwitz           ; 51.03 ;  12.18 
  M488 ;---- ;Tegkwitz             ; 50.59 ;  12.20 
@@ -3877,7 +3877,7 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  M620 ;---- ;Kleiner Inselberg    ; 50.51 ;  10.29 
  M640 ;---- ;Drei Gleichen-Mühlb ; 50.52 ;  10.49 
  M651 ;---- ;Ilmtal-Dienstedt     ; 50.48 ;  11.10 
- M691 ;---- ;Harth-Poellnitz Neun ; 50.46 ;  11.59 
+ M691 ;---- ;Harth-Pöllnitz Neun ; 50.46 ;  11.59 
  M700 ;---- ;Geisa                ; 50.43 ;   9.57 
  M721 ;---- ;Schmalkalden         ; 50.44 ;  10.28 
  M732 ;---- ;Martinroda           ; 50.44 ;  10.53 
@@ -3885,14 +3885,14 @@ K9097 ;---- ;Detmold              ; 51.57 ;   8.54
  M765 ;---- ;Rockendorf           ; 50.41 ;  11.31 
  M772 ;---- ;Schmieritz-Weltwitz  ; 50.44 ;  11.50 
  M774 ;---- ;Leubsdorf            ; 50.42 ;  11.51 
- M799 ;---- ;Goettendorf          ; 50.40 ;  12.05 
+ M799 ;---- ;Göttendorf          ; 50.40 ;  12.05 
  M805 ;---- ;Birx                 ; 50.32 ;  10.03 
  M833 ;---- ;Fraünwald           ; 50.35 ;  10.52 
  M834 ;---- ;Schleusingen         ; 50.31 ;  10.46 
  M846 ;---- ;Katzhütte           ; 50.33 ;  11.02 
  M879 ;---- ;Remptendorf          ; 50.32 ;  11.40 
  M888 ;---- ;Schleiz              ; 50.33 ;  11.47 
- M909 ;---- ;Roemhild-Sülzdorf   ; 50.25 ;  10.29 
+ M909 ;---- ;Römhild-Sülzdorf   ; 50.25 ;  10.29 
  M927 ;---- ;Veilsdorf            ; 50.25 ;  10.49 
  M938 ;---- ;Frankenblick-Mengers ; 50.23 ;  11.08 
  M945 ;---- ;Judenbach-Neünbau   ; 50.26 ;  11.14 
@@ -3907,7 +3907,7 @@ N0136 ;---- ;Bad Schussenried     ; 48.00 ;   9.40
 N0139 ;---- ;Bad Waldsee          ; 47.55 ;   9.45 
  N013 ;---- ;Rossla               ; 51.30 ;  11.20 
 N0149 ;---- ;Marktredw.           ; 50.00 ;  12.07 
-N0151 ;---- ;Schleiden-Schoenes.  ; 50.31 ;   6.24 
+N0151 ;---- ;Schleiden-Schönes.  ; 50.31 ;   6.24 
 N0153 ;---- ;Warendorf            ; 51.57 ;   8.01 
 N0157 ;---- ;Riedlingen           ; 48.09 ;   9.28 
 N0159 ;---- ;Saulgau-Bolstern     ; 47.59 ;   9.28 
@@ -3919,7 +3919,7 @@ N0226 ;---- ;Düren               ; 50.48 ;   6.29
 N0242 ;---- ;Hindelang/Ostrachtal ; 47.27 ;  10.26 
 N0253 ;---- ;Immenstadt           ; 47.33 ;  10.13 
 N0258 ;---- ;Zell I.Wies.-Pfaffb. ; 47.44 ;   7.52 
-N0267 ;---- ;Loerrach             ; 47.38 ;   7.39 
+N0267 ;---- ;Lörrach             ; 47.38 ;   7.39 
 N0273 ;---- ;Leutkirch            ; 47.50 ;  10.01 
 N0283 ;---- ;Heitersheim          ; 47.53 ;   7.39 
 N0291 ;---- ;Breisach             ; 48.02 ;   7.35 
@@ -3932,7 +3932,7 @@ N0406 ;---- ;Dinkelsbühl         ; 49.04 ;  10.20
 N0411 ;---- ;Schramberg           ; 48.13 ;   8.23 
 N0429 ;---- ;Viersen              ; 51.15 ;   6.22 
 N0432 ;---- ;Bopfingen            ; 48.51 ;  10.21 
-N0445 ;---- ;Donauwoerth          ; 48.43 ;  10.47 
+N0445 ;---- ;Donauwörth          ; 48.43 ;  10.47 
 N0447 ;---- ;Straelen             ; 51.27 ;   6.16 
 N0462 ;---- ;Vechta               ; 52.45 ;   8.18 
 N0469 ;---- ;Oberkirch            ; 48.31 ;   8.05 
@@ -3947,7 +3947,7 @@ N0554 ;---- ;Ringgau-Renda        ; 51.04 ;  10.05
 N0586 ;---- ;Schwabmünchen       ; 48.11 ;  10.46 
 N0602 ;---- ;Meppen               ; 52.42 ;   7.18 
 N0635 ;---- ;Witzenhausen-Ziegh.  ; 51.22 ;   9.45 
-N0645 ;---- ;Poettmes-Schorn      ; 48.35 ;  11.06 
+N0645 ;---- ;Pöttmes-Schorn      ; 48.35 ;  11.06 
 N0674 ;---- ;Abensberg-Sandharl.  ; 48.50 ;  11.49 
 N0677 ;---- ;Landau/Pfalz         ; 49.12 ;   8.06 
 N0680 ;---- ;Germersheim          ; 49.13 ;   8.23 
@@ -3977,7 +3977,7 @@ N1107 ;---- ;Neuffen              ; 48.33 ;   9.24
 N1120 ;---- ;Zittau               ; 50.54 ;  14.49 
 N1122 ;---- ;Neustadt/Wn-Altenst. ; 49.43 ;  12.10 
 N1140 ;---- ;Geislingen           ; 48.38 ;   9.51 
-N1147 ;---- ;Goeppingen           ; 48.43 ;   9.37 
+N1147 ;---- ;Göppingen           ; 48.43 ;   9.37 
 N1150 ;---- ;Rotenburg/Fulda      ; 50.59 ;   9.44 
 N1151 ;---- ;Kemnath              ; 49.52 ;  11.54 
 N1156 ;---- ;Guben                ; 51.56 ;  14.42 
@@ -3997,7 +3997,7 @@ N1354 ;---- ;Renningen            ; 48.46 ;   8.57
  N135 ;---- ;Winterfeld-Sallenthi ; 52.46 ;  11.15 
 N1371 ;---- ;Furth Im Wald        ; 49.18 ;  12.50 
 N1382 ;---- ;Falkenstein Kr.Cham  ; 49.06 ;  12.29 
-N1401 ;---- ;Boennigheim          ; 49.02 ;   9.05 
+N1401 ;---- ;Bönnigheim          ; 49.02 ;   9.05 
 N1429 ;---- ;Neukirchen-Seighs.   ; 50.55 ;   9.21 
 N1441 ;---- ;Schwalmstadt         ; 50.54 ;   9.13 
 N1461 ;---- ;Sankt Englmar        ; 49.00 ;  12.50 
@@ -4009,7 +4009,7 @@ N1551 ;---- ;Künzelsau-Morsbach  ; 49.17 ;   9.44
  N158 ;---- ;Ballerstedt          ; 52.44 ;  11.43 
 N1613 ;---- ;Crailsheim           ; 49.08 ;  10.05 
 N1622 ;---- ;Blaufelden           ; 49.18 ;   9.58 
-N1648 ;---- ;Moeckmühl           ; 49.18 ;   9.21 
+N1648 ;---- ;Möckmühl           ; 49.18 ;   9.21 
 N1712 ;---- ;Mosbach-Diedesheim   ; 49.21 ;   9.06 
  N182 ;---- ;Schwarzholz          ; 52.45 ;  11.59 
  N199 ;---- ;Schollene            ; 52.40 ;  12.11 
@@ -4023,7 +4023,7 @@ N2117 ;---- ;Weilheim             ; 47.51 ;  11.09
 N2132 ;---- ;Grünstadt           ; 49.34 ;   8.10 
 N2142 ;---- ;Dachau               ; 48.15 ;  11.27 
 N2147 ;---- ;Starnberg            ; 48.00 ;  11.21 
- N214 ;---- ;Koeckte              ; 52.31 ;  11.08 
+ N214 ;---- ;Köckte              ; 52.31 ;  11.08 
 N2159 ;---- ;Kirchheimbolanden    ; 49.40 ;   8.01 
 N2171 ;---- ;Wolfhagen            ; 51.18 ;   9.09 
 N2173 ;---- ;Pasewalk             ; 53.30 ;  14.00 
@@ -4039,11 +4039,11 @@ N2235 ;---- ;Hofgeismar           ; 51.30 ;   9.23
 N2249 ;---- ;Oppenheim            ; 49.51 ;   8.22 
 N2253 ;---- ;Eging Am See         ; 48.41 ;  13.15 
 N2254 ;---- ;Rüsselsheim         ; 49.59 ;   8.27 
-N2271 ;---- ;Schoenberg/Ndb.      ; 48.50 ;  13.20 
+N2271 ;---- ;Schönberg/Ndb.      ; 48.50 ;  13.20 
 N2274 ;---- ;Sankt Oswald         ; 48.53 ;  13.25 
 N2284 ;---- ;Mauth                ; 48.53 ;  13.35 
 N2311 ;---- ;Willebadessen-Borl.  ; 51.35 ;   9.02 
-N2336 ;---- ;Hoexter              ; 51.47 ;   9.24 
+N2336 ;---- ;Höxter              ; 51.47 ;   9.24 
 N2361 ;---- ;Ottenstein           ; 51.57 ;   9.25 
 N2362 ;---- ;Grimmen              ; 54.07 ;  13.04 
 N2372 ;---- ;Demmin               ; 53.55 ;  13.03 
@@ -4075,21 +4075,21 @@ N2781 ;---- ;Bützow-Wolken       ; 53.51 ;  12.01
 N2813 ;---- ;Bad Doberan          ; 54.07 ;  11.54 
 N2822 ;---- ;Rerik                ; 54.07 ;  11.37 
 N2839 ;---- ;Wismar               ; 53.53 ;  11.26 
-N3001 ;---- ;Schoeppingen         ; 52.06 ;   7.15 
+N3001 ;---- ;Schöppingen         ; 52.06 ;   7.15 
 N3002 ;---- ;Münchberg           ; 50.12 ;  11.48 
 N3003 ;---- ;Gefrees              ; 50.05 ;  11.43 
 N3007 ;---- ;Schwarzenbach/Saale  ; 50.12 ;  11.55 
-N3029 ;---- ;Oerlinghausen        ; 51.58 ;   8.39 
+N3029 ;---- ;örlinghausen        ; 51.58 ;   8.39 
 N3035 ;---- ;Naila                ; 50.20 ;  11.42 
 N3041 ;---- ;Lichtenfels/Ofr.     ; 50.06 ;  11.10 
 N3047 ;---- ;Geroldsgrün-Steinb. ; 50.21 ;  11.35 
 N3049 ;---- ;Emlichheim           ; 52.37 ;   6.51 
 N3052 ;---- ;Presseck             ; 50.14 ;  11.33 
 N3053 ;---- ;Steinbach Am Wald    ; 50.27 ;  11.23 
- N305 ;---- ;Boesdorf             ; 52.25 ;  11.05 
+ N305 ;---- ;Bösdorf             ; 52.25 ;  11.05 
 N3060 ;---- ;Bad Bentheim         ; 52.18 ;   7.10 
 N3102 ;---- ;Ahaus                ; 52.04 ;   7.01 
-N3114 ;---- ;Coesfeld             ; 51.57 ;   7.11 
+N3114 ;---- ;Cösfeld             ; 51.57 ;   7.11 
 N3149 ;---- ;Ebern-Eyrichshof     ; 50.07 ;  10.47 
  N315 ;---- ;Born                 ; 52.22 ;  11.28 
 N3206 ;---- ;Sulingen             ; 52.41 ;   8.49 
@@ -4116,7 +4116,7 @@ N3666 ;---- ;Elsterwerda          ; 51.28 ;  13.32
  N366 ;---- ;Burg-Blumenthal      ; 52.19 ;  11.50 
 N3685 ;---- ;Graefentonna         ; 51.04 ;  10.44 
 N3727 ;---- ;Oberweissenbrunn     ; 50.25 ;   9.57 
-N3729 ;---- ;Bischofsheim/Rhoen   ; 50.24 ;  10.00 
+N3729 ;---- ;Bischofsheim/Rhön   ; 50.24 ;  10.00 
 N3754 ;---- ;Hammelburg           ; 50.07 ;   9.54 
 N3778 ;---- ;Burgsinn             ; 50.09 ;   9.39 
 N3833 ;---- ;Weibersbrunn         ; 49.54 ;   9.24 
@@ -4134,7 +4134,7 @@ N4123 ;---- ;Eibenstock(Talsp.)   ; 50.32 ;  12.36
 N4161 ;---- ;Goslar               ; 51.55 ;  10.26 
 N4162 ;---- ;Zwickau              ; 50.41 ;  12.28 
 N4176 ;---- ;Rottach-Egern        ; 47.41 ;  11.46 
-N4191 ;---- ;Zwoenitz             ; 50.39 ;  12.49 
+N4191 ;---- ;Zwönitz             ; 50.39 ;  12.49 
 N4241 ;---- ;Neu Anspach          ; 50.18 ;   8.30 
 N4242 ;---- ;Wolfenbüttel        ; 52.10 ;  10.31 
 N4248 ;---- ;Rochlitz             ; 51.03 ;  12.49 
@@ -4148,7 +4148,7 @@ N4365 ;---- ;Adelheidsdorf        ; 52.33 ;  10.03
 N4377 ;---- ;Annaberg_Buchholz    ; 50.35 ;  13.00 
  N440 ;---- ;Schackensleben       ; 52.12 ;  11.25 
 N4414 ;---- ;Halberstadt          ; 51.54 ;  11.03 
-N4426 ;---- ;Doernthal            ; 50.44 ;  13.20 
+N4426 ;---- ;Dörnthal            ; 50.44 ;  13.20 
  N443 ;---- ;Irxleben             ; 52.11 ;  11.27 
 N4464 ;---- ;Braunsdorf           ; 50.53 ;  13.01 
 N4513 ;---- ;Grimma               ; 51.14 ;  12.43 
@@ -4157,10 +4157,10 @@ N4561 ;---- ;Herzberg             ; 51.40 ;  10.21
 N4601 ;---- ;Osterode/Harz        ; 51.43 ;  10.16 
 N4623 ;---- ;Northeim             ; 51.43 ;   9.59 
 N4639 ;---- ;Dessau               ; 51.51 ;  12.15 
- N463 ;---- ;Koenigsborn          ; 52.08 ;  11.47 
+ N463 ;---- ;Königsborn          ; 52.08 ;  11.47 
 N4655 ;---- ;Bad Gandersheim      ; 51.52 ;  10.02 
 N4838 ;---- ;Adenstedt            ; 52.00 ;   9.56 
-N4854 ;---- ;Schoeningen          ; 52.08 ;  10.57 
+N4854 ;---- ;Schöningen          ; 52.08 ;  10.57 
  N500 ;---- ;Bühne-Rimbeck       ; 52.00 ;  10.38 
 N5015 ;---- ;Barsinghausen        ; 52.18 ;   9.28 
 N5044 ;---- ;Ingelheim            ; 49.59 ;   8.04 
@@ -4174,7 +4174,7 @@ N5184 ;---- ;Saalfeld             ; 50.39 ;  11.23
 N5227 ;---- ;Kusel                ; 49.32 ;   7.24 
 N5245 ;---- ;Lauterecken          ; 49.39 ;   7.36 
 N5250 ;---- ;Rudolstadt           ; 50.44 ;  11.22 
- N532 ;---- ;Hecklingen-Gross Boe ; 51.53 ;  11.28 
+ N532 ;---- ;Hecklingen-Gross Bö ; 51.53 ;  11.28 
 N5344 ;---- ;Stromberg/Hunsrück  ; 49.57 ;   7.47 
 N5346 ;---- ;Ilmenau              ; 50.41 ;  10.54 
 N5374 ;---- ;Bingen-Büdesheim    ; 49.57 ;   7.54 
@@ -4187,7 +4187,7 @@ N5528 ;---- ;Arnstadt             ; 50.51 ;  10.58
 N5537 ;---- ;Tambach-Dietharz     ; 50.48 ;  10.37 
  N553 ;---- ;Badewitz Bei Zerbst  ; 52.01 ;  12.10 
 N5570 ;---- ;Bad Tennstedt        ; 51.09 ;  10.50 
-N5601 ;---- ;Soemmerda            ; 51.10 ;  11.08 
+N5601 ;---- ;Sömmerda            ; 51.10 ;  11.08 
  N563 ;---- ;Düben               ; 51.56 ;  12.23 
  N566 ;---- ;Jessnitz             ; 51.41 ;  12.18 
  N567 ;---- ;Vockerode            ; 51.52 ;  12.21 
@@ -4204,7 +4204,7 @@ N6160 ;---- ;Butzbach             ; 50.28 ;   8.40
  N616 ;---- ;Oberharz Am Brocken  ; 51.40 ;  10.53 
 N6172 ;---- ;Wetzlar              ; 50.32 ;   8.30 
 N6197 ;---- ;Meuselwitz           ; 51.03 ;  12.18 
-N6208 ;---- ;Dietzhoelztal        ; 50.51 ;   8.20 
+N6208 ;---- ;Dietzhölztal        ; 50.51 ;   8.20 
  N620 ;---- ;Qüdlinburg          ; 51.48 ;  11.08 
 N6223 ;---- ;Herborn              ; 50.41 ;   8.18 
 N6230 ;---- ;Osterholz-Scharmbeck ; 53.13 ;   8.49 
@@ -4215,16 +4215,16 @@ N6259 ;---- ;Weilmünster         ; 50.26 ;   8.23
  N632 ;---- ;Mehringen/Asl        ; 51.44 ;  11.31 
 N6357 ;---- ;Qürfurt             ; 51.23 ;  11.35 
 N6423 ;---- ;Bad Zwischenahn      ; 53.12 ;   8.00 
- N642 ;---- ;Ploetzkau/Saale      ; 51.43 ;  11.41 
+ N642 ;---- ;Plötzkau/Saale      ; 51.43 ;  11.41 
 N6435 ;---- ;Hettstedt            ; 51.39 ;  11.31 
- N652 ;---- ;Koethen (Anhalt)     ; 51.45 ;  12.01 
+ N652 ;---- ;Köthen (Anhalt)     ; 51.45 ;  12.01 
 N6553 ;---- ;Hasselfelde(Wassw.)  ; 51.43 ;  10.49 
 N6566 ;---- ;Altenbrak            ; 51.44 ;  10.56 
 N6695 ;---- ;Oschersleben/Bode    ; 52.01 ;  11.14 
  N671 ;---- ;Kemberg-Radis        ; 51.46 ;  12.31 
 N6813 ;---- ;Lindau/Sachs.-Anhalt ; 52.02 ;  12.06 
 N6935 ;---- ;Haldensleben         ; 52.17 ;  11.26 
-N7012 ;---- ;Bad Oldesloe         ; 53.49 ;  10.24 
+N7012 ;---- ;Bad Oldeslö         ; 53.49 ;  10.24 
 N7029 ;---- ;Ratzeburg            ; 53.42 ;  10.46 
 N7040 ;---- ;Prüm                ; 50.13 ;   6.25 
 N7060 ;---- ;Arzfeld              ; 50.05 ;   6.16 
@@ -4234,9 +4234,9 @@ N7134 ;---- ;Trippstadt           ; 49.22 ;   7.49
 N7135 ;---- ;Templin              ; 53.07 ;  13.31 
 N7142 ;---- ;Zehdenick            ; 52.59 ;  13.21 
  N714 ;---- ;Südharz-Dietersdorf ; 51.32 ;  11.03 
-N7182 ;---- ;Loebau               ; 51.06 ;  14.41 
+N7182 ;---- ;Löbau               ; 51.06 ;  14.41 
 N7239 ;---- ;Hermeskeil           ; 49.39 ;   6.56 
-N7244 ;---- ;Eckernfoerde         ; 54.27 ;   9.51 
+N7244 ;---- ;Eckernförde         ; 54.27 ;   9.51 
 N7314 ;---- ;Weisswasser          ; 51.30 ;  14.37 
 N7316 ;---- ;Merzig               ; 49.27 ;   6.38 
  N731 ;---- ;Mansfeld-Annarode    ; 51.33 ;  11.24 
@@ -4260,10 +4260,10 @@ N7744 ;---- ;Altenkirchen         ; 50.41 ;   7.39
 N7817 ;---- ;Pritzwalk            ; 53.09 ;  12.10 
 N7822 ;---- ;Blankenheim/Ahrhüt. ; 50.24 ;   6.44 
 N7868 ;---- ;Stendal              ; 52.34 ;  11.53 
- N793 ;---- ;Zoerbig              ; 51.36 ;  12.11 
+ N793 ;---- ;Zörbig              ; 51.36 ;  12.11 
 N8032 ;---- ;Kirchen/Sieg         ; 50.48 ;   7.54 
 N8044 ;---- ;Weitefeld            ; 50.44 ;   7.56 
-N8101 ;---- ;Waldbroel            ; 50.52 ;   7.37 
+N8101 ;---- ;Waldbröl            ; 50.52 ;   7.37 
 N8128 ;---- ;Siegburg             ; 50.48 ;   7.12 
 N8146 ;---- ;Gummersbach          ; 51.01 ;   7.35 
  N815 ;---- ;Bibra, Bad-Altenroda ; 51.14 ;  11.35 
@@ -4295,9 +4295,9 @@ N8623 ;---- ;Brilon               ; 51.25 ;   8.39
 N8625 ;---- ;Stadersand           ; 53.38 ;   9.32 
 N8631 ;---- ;Rüthen              ; 51.30 ;   8.27 
 N8634 ;---- ;Warstein             ; 51.27 ;   8.21 
-N8653 ;---- ;Moehne               ; 51.30 ;   8.04 
+N8653 ;---- ;Möhne               ; 51.30 ;   8.04 
 N8667 ;---- ;Bad Bramstedt        ; 53.55 ;   9.54 
-N8686 ;---- ;Froendenberg         ; 51.28 ;   7.44 
+N8686 ;---- ;Fröndenberg         ; 51.28 ;   7.44 
 N8690 ;---- ;Brokdorf             ; 53.52 ;   9.20 
 N8716 ;---- ;Schwerte             ; 51.28 ;   7.34 
 N8723 ;---- ;Winterberg-Altastbg. ; 51.12 ;   8.28 
@@ -4307,14 +4307,14 @@ N8825 ;---- ;Verse                ; 51.12 ;   7.41
 N8829 ;---- ;Lüdenscheid         ; 51.13 ;   7.38 
 N8832 ;---- ;Iserlohn-Roden       ; 51.22 ;   7.40 
 N8864 ;---- ;Ennepetal-Milspe     ; 51.18 ;   7.19 
-N8867 ;---- ;Sprockhoevel-Hassl.  ; 51.20 ;   7.17 
+N8867 ;---- ;Sprockhövel-Hassl.  ; 51.20 ;   7.17 
 N8884 ;---- ;Hagen                ; 51.21 ;   7.27 
  N891 ;---- ;Elster-Saale-Kanal   ; 51.21 ;  12.11 
 N8947 ;---- ;Velbert-Langenberg   ; 51.22 ;   7.07 
 N9030 ;---- ;Herne                ; 51.32 ;   7.13 
 N9067 ;---- ;Bottrop              ; 51.33 ;   6.57 
 N9079 ;---- ;Oberhausen           ; 51.31 ;   6.49 
-N9109 ;---- ;Moers                ; 51.27 ;   6.39 
+N9109 ;---- ;Mörs                ; 51.27 ;   6.39 
 N9117 ;---- ;Hildburghausen       ; 50.26 ;  10.43 
 N9126 ;---- ;Schmiedefeld/Rstg.   ; 50.37 ;  10.49 
 N9154 ;---- ;Suhl                 ; 50.37 ;  10.40 
@@ -4325,7 +4325,7 @@ N9320 ;---- ;Delbrück            ; 51.46 ;   8.33
 N9323 ;---- ;Wadersloh            ; 51.46 ;   8.16 
 N9328 ;---- ;Ruhla                ; 50.54 ;  10.22 
 N9349 ;---- ;Gotha                ; 50.56 ;  10.40 
-N9350 ;---- ;Soest                ; 51.34 ;   8.07 
+N9350 ;---- ;Söst                ; 51.34 ;   8.07 
 N9357 ;---- ;Eisenach             ; 50.59 ;  10.22 
 N9401 ;---- ;Hamm                 ; 51.41 ;   7.49 
 N9413 ;---- ;Eilsleben            ; 52.09 ;  11.13 
@@ -4340,7 +4340,7 @@ N9610 ;---- ;Wei Enfels           ; 51.12 ;  11.58
  N992 ;---- ;Osterfeld            ; 51.01 ;  11.56 
  O013 ;---- ;Dorfchemnitz         ; 50.40 ;  12.50 
  O025 ;---- ;Bad Muskau           ; 51.34 ;  14.42 
- O039 ;---- ;Schoenwoelkau-Brinni ; 51.31 ;  12.26 
+ O039 ;---- ;Schönwölkau-Brinni ; 51.31 ;  12.26 
  O057 ;---- ;Klitschen Bei Torgau ; 51.31 ;  12.55 
  O099 ;---- ;Haehnichen-Trebus    ; 51.20 ;  14.50 
  O120 ;---- ;Eilenburg            ; 51.28 ;  12.40 
@@ -4350,8 +4350,8 @@ N9610 ;---- ;Wei Enfels           ; 51.12 ;  11.58
  O215 ;---- ;Waldsteinberg        ; 51.18 ;  12.35 
  O248 ;---- ;Heyda Bei Riesa      ; 51.16 ;  13.22 
  O251 ;---- ;Strauch              ; 51.22 ;  13.35 
- O252 ;---- ;Schoenborn           ; 51.19 ;  13.43 
- O268 ;---- ;Schoenteichen-Cunner ; 51.19 ;  14.03 
+ O252 ;---- ;Schönborn           ; 51.19 ;  13.43 
+ O268 ;---- ;Schönteichen-Cunner ; 51.19 ;  14.03 
  O305 ;---- ;Pegau                ; 51.10 ;  12.16 
  O322 ;---- ;Grimma-Kleinbothen   ; 51.11 ;  12.46 
  O348 ;---- ;Garsebach Bei Meisse ; 51.08 ;  13.26 
@@ -4370,7 +4370,7 @@ N9610 ;---- ;Wei Enfels           ; 51.12 ;  11.58
  O543 ;---- ;Wilsdruff-Mohorn     ; 51.01 ;  13.28 
  O566 ;---- ;Lohmen/Sachsen       ; 50.59 ;  13.59 
  O580 ;---- ;Dürrhennersdorf     ; 51.04 ;  14.37 
- O598 ;---- ;Bertsdorf-Hoernitz   ; 50.54 ;  14.45 
+ O598 ;---- ;Bertsdorf-Hörnitz   ; 50.54 ;  14.45 
  O625 ;---- ;Frankenberg-Altenhai ; 50.53 ;  13.02 
  O660 ;---- ;Dippoldiswalde-Rein. ; 50.55 ;  13.43 
  O708 ;---- ;Crimmitschau-Mannich ; 50.49 ;  12.18 
@@ -4379,7 +4379,7 @@ N9610 ;---- ;Wei Enfels           ; 51.12 ;  11.58
  O805 ;---- ;Lichtentanne         ; 50.41 ;  12.26 
  O842 ;---- ;Deutschneudorf-Brüd ; 50.37 ;  13.29 
  O846 ;---- ;Marienberg-Rübenau  ; 50.35 ;  13.18 
- O862 ;---- ;Marienhoehe          ; 50.36 ;  12.23 
+ O862 ;---- ;Marienhöhe          ; 50.36 ;  12.23 
  O863 ;---- ;Aü                  ; 50.35 ;  12.43 
  O868 ;---- ;Treün               ; 50.33 ;  12.17 
  O877 ;---- ;Stützengrün-Hundsh ; 50.33 ;  12.34 
@@ -4417,7 +4417,7 @@ P0024 ;---- ;Riva D. Garda        ; 45.56 ;  10.59
 P0025 ;---- ;Geesthacht           ; 53.25 ;  10.20 
 P0026 ;EDHI ;Finkenwerder         ; 53.32 ;   9.50 
 P0027 ;---- ;Brunsbüttel/Swa     ; 53.54 ;   9.08 
-P0028 ;---- ;Hoechstadt           ; 49.41 ;  10.50 
+P0028 ;---- ;Höchstadt           ; 49.41 ;  10.50 
 P0029 ;---- ;Issum                ; 51.32 ;   6.25 
 P0030 ;---- ;Oberhausen-Sterkrade ; 51.32 ;   6.52 
 P0031 ;---- ;Mülheim/Ruhr        ; 51.26 ;   6.53 
@@ -4428,7 +4428,7 @@ P0035 ;---- ;Westerberg           ; 47.46 ;  12.37
 P0036 ;---- ;Münster Zentrum     ; 51.58 ;   7.38 
 P0037 ;---- ;Metalleurop          ; 53.33 ;   8.28 
 P0038 ;---- ;Cottbus/Lub          ; 51.45 ;  14.19 
-P0039 ;---- ;Koenigs Wusterh./Lub ; 52.18 ;  13.38 
+P0039 ;---- ;Königs Wusterh./Lub ; 52.18 ;  13.38 
 P0040 ;---- ;Potsdam-Zentrum/Lub  ; 52.24 ;  13.04 
 P0041 ;---- ;Premnitz/Lub         ; 52.32 ;  12.21 
 P0042 ;---- ;Schwedt/Lub          ; 53.03 ;  14.18 
@@ -4445,7 +4445,7 @@ P0051 ;---- ;Dülmen              ; 51.50 ;   7.14
 P0052 ;---- ;Arbil                ; 36.12 ;  44.01 
 P0053 ;---- ;Anemolter            ; 52.30 ;   9.05 
 P0054 ;---- ;Bornum Am Harz       ; 51.55 ;  10.10 
-P0055 ;---- ;Altoetting           ; 48.16 ;  12.38 
+P0055 ;---- ;Altötting           ; 48.16 ;  12.38 
 P0056 ;---- ;Lupfen               ; 48.05 ;   8.30 
 P0057 ;---- ;Grosser Beerberg     ; 50.40 ;  10.45 
 P0058 ;---- ;Sankt Gallenkirch    ; 47.02 ;   9.59 
@@ -4454,10 +4454,10 @@ P0060 ;---- ;Patscherkofel        ; 47.13 ;  11.29
 P0061 ;---- ;Hundstein            ; 47.22 ;  12.54 
 P0062 ;---- ;Traunkirchen         ; 47.48 ;  13.48 
 P0063 ;---- ;Ulrichsberg          ; 48.41 ;  13.55 
-P0064 ;---- ;Ploeckenstein        ; 48.47 ;  13.52 
-P0065 ;---- ;Grosser Hoellengogel ; 47.45 ;  13.40 
+P0064 ;---- ;Plöckenstein        ; 48.47 ;  13.52 
+P0065 ;---- ;Grosser Höllengogel ; 47.45 ;  13.40 
 P0066 ;---- ;Türnitz             ; 47.57 ;  15.30 
-P0067 ;---- ;Hoellenstein/Ybbs    ; 47.45 ;  14.45 
+P0067 ;---- ;Höllenstein/Ybbs    ; 47.45 ;  14.45 
 P0068 ;---- ;Hochschneeberg       ; 47.45 ;  15.50 
 P0069 ;---- ;Kammspitz            ; 47.29 ;  13.51 
 P0070 ;---- ;Chatillon            ; 45.45 ;   7.37 
@@ -4507,18 +4507,18 @@ P0114 ;---- ;Of-Post H5           ; 50.27 ;   9.12
 P0115 ;---- ;Loiblpass            ; 46.25 ;  14.17 
 P0116 ;---- ;Neürn/Nyrsko        ; 49.18 ;  13.10 
 P0118 ;---- ;Paso Di Campelli     ; 46.01 ;  10.01 
-P0119 ;---- ;Schmoelln            ; 53.18 ;  14.05 
+P0119 ;---- ;Schmölln            ; 53.18 ;  14.05 
 P0120 ;---- ;Hamburg-Neüng.      ; 53.25 ;  10.14 
 P0121 ;---- ;Wennigsen            ; 52.16 ;   9.39 
 P0122 ;---- ;Wielen               ; 52.32 ;   6.45 
 P0123 ;---- ;Laucha               ; 51.07 ;  14.39 
-P0124 ;---- ;Timmendorf/Poel      ; 53.59 ;  11.23 
+P0124 ;---- ;Timmendorf/Pöl      ; 53.59 ;  11.23 
 P0125 ;---- ;Kragelund            ; 54.41 ;   9.49 
 P0126 ;---- ;Lindewitt            ; 54.43 ;   9.09 
-P0127 ;---- ;Soellmnitz           ; 50.57 ;  12.09 
+P0127 ;---- ;Söllmnitz           ; 50.57 ;  12.09 
 P0128 ;---- ;Podelzig             ; 52.28 ;  14.31 
 P0129 ;---- ;Delitzsch-Selben     ; 51.30 ;  12.23 
-P0130 ;---- ;Krummhoern-Loquard   ; 53.23 ;   7.04 
+P0130 ;---- ;Krummhörn-Loquard   ; 53.23 ;   7.04 
 P0131 ;---- ;Kaiser-Wilh.-Koog    ; 53.56 ;   8.56 
 P0132 ;---- ;Messmast Whv         ; 53.37 ;   8.03 
 P0133 ;---- ;Messmast Ol          ; 53.09 ;   8.03 
@@ -4541,7 +4541,7 @@ P0148 ;---- ;Menslage             ; 52.35 ;   7.43
 P0149 ;---- ;Garlstorf            ; 53.14 ;  10.00 
 P0150 ;---- ;St.Peter-Ording      ; 54.19 ;   8.41 
 P0151 ;---- ;Hallig Hooge         ; 54.34 ;   8.32 
-P0152 ;---- ;Ploen                ; 54.10 ;  10.23 
+P0152 ;---- ;Plön                ; 54.10 ;  10.23 
 P0153 ;---- ;Nordw. Fpn           ; 55.00 ;   6.27 
 P0154 ;---- ;Westl. Sylt          ; 55.00 ;   7.18 
 P0155 ;---- ;Brugge               ; 51.13 ;   3.14 
@@ -4585,10 +4585,10 @@ P0193 ;---- ;Hinterweidenthal     ; 49.12 ;   7.45
 P0194 ;---- ;Freinsheim           ; 49.30 ;   8.13 
 P0195 ;---- ;Rockenhausen         ; 49.38 ;   7.49 
 P0196 ;---- ;Eisenberg            ; 49.38 ;   8.05 
-P0197 ;---- ;Woerth               ; 49.48 ;   9.09 
+P0197 ;---- ;Wörth               ; 49.48 ;   9.09 
 P0198 ;---- ;Miesau               ; 49.24 ;   7.26 
 P0199 ;---- ;ütersen             ; 53.41 ;   9.39 
-P0200 ;---- ;Laboe                ; 54.24 ;  10.15 
+P0200 ;---- ;Labö                ; 54.24 ;  10.15 
 P0201 ;---- ;Schenefeld           ; 53.36 ;   9.49 
 P0202 ;---- ;Glinde               ; 53.32 ;  10.13 
 P0203 ;---- ;Wittingen            ; 52.43 ;  10.44 
@@ -4615,10 +4615,10 @@ P0223 ;---- ;Leichlingen          ; 51.07 ;   7.01
 P0224 ;---- ;Baesweiler           ; 50.54 ;   6.11 
 P0225 ;---- ;Bergheim             ; 50.55 ;   6.38 
 P0226 ;---- ;Bergisch Gladbach    ; 50.59 ;   7.07 
-P0227 ;---- ;Koenigswinter        ; 50.40 ;   7.11 
+P0227 ;---- ;Königswinter        ; 50.40 ;   7.11 
 P0228 ;---- ;Eitorf               ; 50.46 ;   7.26 
 P0229 ;---- ;Reken                ; 51.50 ;   7.02 
- P022 ;---- ;Ostheim V.D. Rhoen   ; 50.27 ;  10.13 
+ P022 ;---- ;Ostheim V.D. Rhön   ; 50.27 ;  10.13 
 P0230 ;---- ;Ascheberg            ; 51.47 ;   7.37 
 P0231 ;---- ;Halle/Nord.Westfalen ; 52.04 ;   8.22 
 P0232 ;---- ;Holte-Stukenbrock    ; 51.54 ;   8.39 
@@ -4641,7 +4641,7 @@ P0252 ;---- ;Billigheim           ; 49.21 ;   9.16
 P0253 ;---- ;Lossburg             ; 48.43 ;   8.45 
 P0254 ;---- ;Kirchzarten          ; 47.58 ;   7.57 
 P0255 ;---- ;Endingen             ; 48.08 ;   7.42 
-P0256 ;---- ;Ottenhoefen          ; 48.20 ;   8.05 
+P0256 ;---- ;Ottenhöfen          ; 48.20 ;   8.05 
 P0257 ;---- ;Singen               ; 47.45 ;   8.49 
 P0258 ;---- ;Jestetten            ; 47.39 ;   8.34 
 P0259 ;---- ;Truchtelfingen       ; 48.14 ;   9.01 
@@ -4673,9 +4673,9 @@ P0286 ;---- ;Sukow/Banzkow        ; 53.34 ;  11.30
 P0288 ;---- ;Meerane              ; 50.51 ;  12.27 
 P0289 ;---- ;Kaebschütztal       ; 51.10 ;  13.23 
 P0290 ;---- ;Oppach               ; 51.04 ;  14.31 
-P0291 ;---- ;Doebeln              ; 51.04 ;  13.04 
+P0291 ;---- ;Döbeln              ; 51.04 ;  13.04 
 P0292 ;---- ;Wurzen               ; 51.22 ;  12.44 
-P0293 ;---- ;Poessneck            ; 50.40 ;  11.33 
+P0293 ;---- ;Pössneck            ; 50.40 ;  11.33 
 P0295 ;---- ;Niesky               ; 51.17 ;  14.51 
 P0297 ;---- ;Dingolfing           ; 48.45 ;  12.33 
 P0298 ;---- ;Arlberg              ; 47.08 ;  10.11 
@@ -4688,7 +4688,7 @@ P0303 ;---- ;Weinsberg            ; 48.24 ;  15.06
 P0304 ;---- ;Kaisereiche          ; 47.57 ;  16.41 
 P0305 ;---- ;Sonnenberg           ; 47.53 ;  16.29 
 P0306 ;---- ;Wank                 ; 47.30 ;  11.08 
-P0307 ;---- ;Hoernle              ; 47.38 ;  11.04 
+P0307 ;---- ;Hörnle              ; 47.38 ;  11.04 
 P0308 ;---- ;Brauneck             ; 47.40 ;  11.31 
 P0309 ;---- ;Hochfelln            ; 47.45 ;  12.33 
 P0310 ;---- ;Predigtstuhl         ; 47.42 ;  12.52 
@@ -4712,13 +4712,13 @@ P0328 ;---- ;Siedlinghausen       ; 51.15 ;   8.28
 P0329 ;---- ;Marsberg-Postweg     ; 51.26 ;   8.47 
  P032 ;---- ;Aubstadt             ; 50.20 ;  10.27 
 P0330 ;---- ;Horn                 ; 51.53 ;   8.57 
-P0331 ;---- ;Goehl                ; 54.17 ;  10.56 
+P0331 ;---- ;Göhl                ; 54.17 ;  10.56 
 P0332 ;---- ;Bisdorf              ; 54.28 ;  11.10 
 P0333 ;---- ;Khania               ; 35.31 ;  24.01 
 P0337 ;---- ;San Pedro De Macoris ; 18.30 ; -69.18 
 P0338 ;---- ;S.Franci. De Macoris ; 19.19 ; -70.15 
 P0339 ;---- ;Concepcion D.L. Vega ; 19.13 ; -70.31 
- P033 ;---- ;Bad Koenigshofen     ; 50.17 ;  10.27 
+ P033 ;---- ;Bad Königshofen     ; 50.17 ;  10.27 
 P0340 ;---- ;Gonaives             ; 19.27 ; -72.41 
 P0342 ;---- ;Nationalpark Jaragua ; 17.37 ; -71.25 
 P0343 ;---- ;Nat.Pk. Mte. Christi ; 19.52 ; -71.39 
@@ -4729,7 +4729,7 @@ P0347 ;---- ;Harrislee            ; 54.48 ;   9.23
 P0348 ;---- ;Malente              ; 54.10 ;  10.33 
 P0349 ;---- ;Marne                ; 53.57 ;   9.01 
 P0350 ;---- ;Reinfeld             ; 53.50 ;  10.29 
-P0351 ;---- ;Schoenberg           ; 54.24 ;  10.22 
+P0351 ;---- ;Schönberg           ; 54.24 ;  10.22 
 P0352 ;---- ;Trappenkamp          ; 54.02 ;  10.13 
 P0353 ;---- ;Wesselburen          ; 54.13 ;   8.55 
 P0354 ;---- ;Meissner             ; 51.14 ;   9.53 
@@ -4769,9 +4769,9 @@ P0388 ;---- ;Hintersee            ; 47.43 ;  13.17
 P0389 ;---- ;Kaunertaler Gletsch. ; 47.00 ;  10.47 
  P038 ;---- ;Sulzdorf An Der Lede ; 50.14 ;  10.34 
 P0390 ;---- ;Matrei/Osttirol      ; 47.00 ;  12.32 
-P0391 ;---- ;Hochsoelden          ; 47.04 ;  10.54 
+P0391 ;---- ;Hochsölden          ; 47.04 ;  10.54 
 P0392 ;---- ;St.Jakob/Defereggen. ; 46.54 ;  12.22 
-P0393 ;---- ;Turracher Hoehe      ; 46.54 ;  13.52 
+P0393 ;---- ;Turracher Höhe      ; 46.54 ;  13.52 
 P0394 ;---- ;Wagrain              ; 47.20 ;  13.17 
 P0395 ;---- ;Wolfsberg            ; 46.47 ;  14.59 
 P0396 ;---- ;Are                  ; 63.23 ;  13.12 
@@ -4824,7 +4824,7 @@ P0447 ;LFMQ ;Le Castellet         ; 43.16 ;   5.47
 P0448 ;LTFJ ;Sabiha Gokcen Intl.  ; 40.54 ;  29.19 
 P0449 ;LIQS ;Ampugnano            ; 43.15 ;  11.15 
 P0450 ;---- ;Kisa                 ; 58.06 ;  15.48 
-P0451 ;---- ;Goeta Kanal          ; 58.36 ;  15.54 
+P0451 ;---- ;Göta Kanal          ; 58.36 ;  15.54 
 P0452 ;---- ;Vaettern             ; 58.18 ;  14.36 
 P0453 ;---- ;Hjaelmaren           ; 59.12 ;  15.42 
 P0454 ;---- ;Katrineholm          ; 59.06 ;  16.30 
@@ -4836,7 +4836,7 @@ P0459 ;---- ;Skyllberg            ; 58.54 ;  15.18
 P0460 ;---- ;Smaland              ; 57.24 ;  15.06 
 P0461 ;---- ;Boras                ; 57.30 ;  13.36 
 P0462 ;---- ;Alleberg             ; 58.12 ;  13.30 
-P0463 ;---- ;Toerreboda           ; 58.48 ;  14.24 
+P0463 ;---- ;Törreboda           ; 58.48 ;  14.24 
 P0464 ;---- ;Vaennern             ; 58.54 ;  13.12 
 P0465 ;---- ;Degerfors            ; 59.36 ;  14.30 
 P0466 ;---- ;Bergslagen           ; 60.00 ;  15.12 
@@ -4890,7 +4890,7 @@ P0512 ;---- ;Haarstrang           ; 51.31 ;   8.14
 P0513 ;---- ;Neukirchen           ; 51.04 ;  10.20 
 P0514 ;---- ;Rauschwitz           ; 51.00 ;  11.46 
 P0515 ;---- ;Schilbach            ; 50.30 ;  11.52 
-P0516 ;---- ;Schoenewalde         ; 52.01 ;  12.49 
+P0516 ;---- ;Schönewalde         ; 52.01 ;  12.49 
 P0517 ;---- ;Usinsk               ; 66.00 ;  57.33 
 P0518 ;---- ;Ragusa               ; 36.55 ;  14.43 
 P0519 ;---- ;Jining / Shandong    ; 35.24 ; 116.34 
@@ -4980,7 +4980,7 @@ P0620 ;---- ;Schwartenberg        ; 52.50 ;   7.06
 P0621 ;---- ;Berdel               ; 51.57 ;   7.47 
 P0622 ;---- ;Freren               ; 52.29 ;   7.32 
 P0624 ;---- ;Schirl               ; 52.01 ;   7.53 
-P0625 ;---- ;Doerenthe            ; 52.13 ;   7.39 
+P0625 ;---- ;Dörenthe            ; 52.13 ;   7.39 
 P0626 ;---- ;Riesenbeck           ; 52.14 ;   7.36 
 P0627 ;---- ;Bevergern            ; 52.16 ;   7.36 
 P0628 ;---- ;Maekel               ; 52.41 ;   8.29 
@@ -4991,7 +4991,7 @@ P0631 ;---- ;Ostbevern            ; 52.03 ;   7.51
 P0632 ;---- ;Ostbevern/Brock      ; 52.04 ;   7.54 
 P0633 ;---- ;Ostbevern/überwas.  ; 52.01 ;   7.51 
 P0634 ;---- ;Bohmte               ; 52.23 ;   8.18 
-P0635 ;---- ;Lemfoerde            ; 52.29 ;   8.23 
+P0635 ;---- ;Lemförde            ; 52.29 ;   8.23 
 P0636 ;---- ;Lengerich            ; 52.34 ;   7.32 
 P0637 ;---- ;Merzen               ; 52.28 ;   7.46 
 P0638 ;---- ;Neünkirchen         ; 52.23 ;   7.52 
@@ -5016,7 +5016,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P086 ;---- ;Helmbrechts          ; 50.14 ;  11.42 
  P088 ;---- ;Stammbach-Qürenbach ; 50.09 ;  11.44 
  P095 ;---- ;Rehau                ; 50.13 ;  12.02 
- P098 ;---- ;Ploessberg           ; 50.12 ;  12.08 
+ P098 ;---- ;Plössberg           ; 50.12 ;  12.08 
  P099 ;---- ;Selb-Spielberg       ; 50.10 ;  12.02 
  P100 ;---- ;Kahl (Main)          ; 50.04 ;   8.59 
  P101 ;---- ;Kahl                 ; 50.04 ;   9.01 
@@ -5030,11 +5030,11 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P131 ;---- ;Schonungen-Mainberg  ; 50.04 ;  10.18 
  P134 ;---- ;Schweinfurt          ; 50.01 ;  10.13 
  P137 ;---- ;Kolitzheim           ; 49.55 ;  10.14 
- P141 ;---- ;Koenigsberg/Bayern-H ; 50.05 ;  10.29 
+ P141 ;---- ;Königsberg/Bayern-H ; 50.05 ;  10.29 
  P147 ;---- ;Oberaurach-Fatschenb ; 49.55 ;  10.36 
  P148 ;---- ;Ebrach               ; 49.51 ;  10.30 
  P151 ;---- ;Rentweinsdorf-Treinf ; 50.04 ;  10.49 
- P158 ;---- ;Schesslitz-Koettensd ; 49.58 ;  11.01 
+ P158 ;---- ;Schesslitz-Köttensd ; 49.58 ;  11.01 
  P159 ;---- ;Hirschaid            ; 49.49 ;  11.01 
  P164 ;---- ;Thurnau-Tannfeld     ; 49.59 ;  11.24 
  P165 ;---- ;Stadelhofen          ; 50.01 ;  11.12 
@@ -5063,22 +5063,22 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P249 ;---- ;Wilhelmsdorf/Mittelf ; 49.34 ;  10.44 
  P252 ;---- ;Altendorf/Oberfranke ; 49.48 ;  11.00 
  P254 ;---- ;Randersacker         ; 49.45 ;   9.59 
- P257 ;---- ;Moehrendorf-Klsee.   ; 49.39 ;  11.01 
- P262 ;---- ;Goessweinstein       ; 49.46 ;  11.19 
- P264 ;---- ;Roedelsee            ; 49.43 ;  10.15 
+ P257 ;---- ;Möhrendorf-Klsee.   ; 49.39 ;  11.01 
+ P262 ;---- ;Gössweinstein       ; 49.46 ;  11.19 
+ P264 ;---- ;Rödelsee            ; 49.43 ;  10.15 
  P265 ;---- ;Graefenberg-Kasberg  ; 49.40 ;  11.13 
  P266 ;---- ;Lauf/Pegnitz (Klaera ; 49.30 ;  11.16 
  P267 ;---- ;Hienberg             ; 49.36 ;  11.22 
  P270 ;---- ;Plech                ; 49.39 ;  11.28 
  P271 ;---- ;Pegnitz (Klaeranlage ; 49.44 ;  11.34 
  P280 ;---- ;Neustadt Am Kulm     ; 49.49 ;  11.52 
- P287 ;---- ;Freihung-Grossschoen ; 49.34 ;  11.53 
+ P287 ;---- ;Freihung-Grossschön ; 49.34 ;  11.53 
  P289 ;---- ;Naabbrücke          ; 49.35 ;  12.08 
  P291 ;---- ;Waldnaab             ; 49.47 ;  12.10 
- P292 ;---- ;Ploessberg-Liebenste ; 49.49 ;  12.20 
+ P292 ;---- ;Plössberg-Liebenste ; 49.49 ;  12.20 
  P294 ;---- ;Flossenbürg         ; 49.44 ;  12.21 
  P298 ;---- ;Waidhaus-Pfrentsch   ; 49.37 ;  12.29 
- P299 ;---- ;Schoensee-Dietersdor ; 49.32 ;  12.34 
+ P299 ;---- ;Schönsee-Dietersdor ; 49.32 ;  12.34 
  P300 ;---- ;Simmershofen-Adelhof ; 49.32 ;  10.09 
  P302 ;---- ;Burgbernheim         ; 49.27 ;  10.20 
  P305 ;---- ;Rothenburg Ob Der Ta ; 49.23 ;  10.10 
@@ -5100,7 +5100,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P352 ;---- ;Edelsfeld            ; 49.35 ;  11.42 
  P353 ;---- ;Vilstal              ; 49.24 ;  11.54 
  P354 ;---- ;Amberg-Unterammersr. ; 49.28 ;  11.51 
- P355 ;---- ;Roellbach            ; 49.46 ;   9.15 
+ P355 ;---- ;Röllbach            ; 49.46 ;   9.15 
  P356 ;---- ;Kastl, Kreis Amberg- ; 49.22 ;  11.41 
  P359 ;---- ;Schmidmühlen        ; 49.17 ;  11.55 
  P362 ;---- ;Nabburg (Flussmeiste ; 49.27 ;  12.11 
@@ -5120,7 +5120,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P410 ;---- ;Bechhofen/Mittelfran ; 49.10 ;  10.35 
  P411 ;---- ;Haundorf-Obererlbach ; 49.11 ;  10.49 
  P417 ;---- ;Wassertrüdingen (Kl ; 49.02 ;  10.36 
- P418 ;---- ;Polsingen-Doeckingen ; 48.56 ;  10.46 
+ P418 ;---- ;Polsingen-Döckingen ; 48.56 ;  10.46 
  P420 ;---- ;Pleinfeld-Mandlesmü ; 49.07 ;  10.58 
  P421 ;---- ;Georgensgmünd       ; 49.12 ;  11.02 
  P422 ;---- ;Rothsee Bei Allersbe ; 49.13 ;  11.11 
@@ -5135,7 +5135,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P452 ;---- ;Tb Eichelberg        ; 49.12 ;  12.07 
  P453 ;---- ;Nittenau-Harting     ; 49.10 ;  12.17 
  P460 ;---- ;Hagelstadt           ; 48.54 ;  12.13 
- P463 ;---- ;Schorndorf-Knoebling ; 49.10 ;  12.37 
+ P463 ;---- ;Schorndorf-Knöbling ; 49.10 ;  12.37 
  P466 ;---- ;Stallwang            ; 49.04 ;  12.38 
  P467 ;---- ;Wiesenfelden-Utzenze ; 49.02 ;  12.33 
  P468 ;---- ;Aholfing             ; 48.56 ;  12.28 
@@ -5146,12 +5146,12 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P486 ;---- ;Teisnach             ; 49.02 ;  12.59 
  P501 ;---- ;Reimlingen           ; 48.50 ;  10.31 
  P505 ;---- ;Aura Im Sinngrund    ; 50.11 ;   9.34 
- P515 ;---- ;Donauwoerth-Osterwe. ; 48.44 ;  10.44 
+ P515 ;---- ;Donauwörth-Osterwe. ; 48.44 ;  10.44 
  P517 ;---- ;Bissingen (Klaeranla ; 48.43 ;  10.38 
  P521 ;---- ;Tagmersheim-Blossena ; 48.49 ;  10.56 
  P522 ;---- ;Eichstaett-Landersh. ; 48.53 ;  11.14 
- P532 ;---- ;Koesching            ; 48.50 ;  11.29 
- P533 ;---- ;Koeschinger Forst    ; 48.51 ;  11.27 
+ P532 ;---- ;Kösching            ; 48.50 ;  11.29 
+ P533 ;---- ;Köschinger Forst    ; 48.51 ;  11.27 
  P535 ;---- ;Ingolstadt (Flussmei ; 48.46 ;  11.27 
  P542 ;---- ;Markt Erlbach-Mosba. ; 49.32 ;  10.38 
  P546 ;---- ;Siegenburg (Klaeranl ; 48.46 ;  11.50 
@@ -5172,7 +5172,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P586 ;---- ;Saldenburg-Entschenr ; 48.47 ;  13.19 
  P589 ;---- ;Galgenberg           ; 48.38 ;  13.18 
  P594 ;---- ;Grainert-Rehberg     ; 48.47 ;  13.38 
- P597 ;---- ;Büchlberg-Tannoed   ; 48.39 ;  13.31 
+ P597 ;---- ;Büchlberg-Tannöd   ; 48.39 ;  13.31 
  P599 ;---- ;Sonnen               ; 48.41 ;  13.44 
  P602 ;---- ;Dillingen-Fristingen ; 48.34 ;  10.34 
  P606 ;---- ;Günzburg            ; 48.29 ;  10.16 
@@ -5213,7 +5213,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P718 ;---- ;Breitenbrunn-Fürbuc ; 48.08 ;  10.22 
  P724 ;---- ;Schwabmünchen       ; 48.12 ;  10.44 
  P732 ;---- ;Mering (Bauhof)      ; 48.16 ;  10.59 
- P738 ;---- ;Schoeffelding        ; 48.04 ;  10.58 
+ P738 ;---- ;Schöffelding        ; 48.04 ;  10.58 
  P741 ;---- ;Maisach-Galgen       ; 48.13 ;  11.12 
  P748 ;---- ;Oberpfaffenhofen     ; 48.06 ;  11.18 
  P755 ;---- ;Aschheim             ; 48.13 ;  11.41 
@@ -5236,7 +5236,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P811 ;---- ;Oberstaufen-Thalkirc ; 47.34 ;  10.05 
  P817 ;---- ;Kaufbeuren           ; 47.52 ;  10.36 
  P818 ;---- ;Kraftisried          ; 47.46 ;  10.28 
- P821 ;---- ;Buchloe              ; 48.02 ;  10.44 
+ P821 ;---- ;Buchlö              ; 48.02 ;  10.44 
  P824 ;---- ;Vilgertshofen-Pflugd ; 47.58 ;  10.55 
  P825 ;---- ;Eberfing             ; 47.48 ;  11.12 
  P829 ;---- ;Steingaden-Lauterbac ; 47.43 ;  10.53 
@@ -5261,9 +5261,9 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P887 ;---- ;Sigmarszell-Zeiserts ; 47.35 ;   9.44 
  P892 ;---- ;Waging Am See        ; 47.55 ;  12.46 
  P893 ;---- ;Teisendorf           ; 47.51 ;  12.50 
- P894 ;---- ;Waging Am See-Schnoe ; 47.58 ;  12.46 
+ P894 ;---- ;Waging Am See-Schnö ; 47.58 ;  12.46 
  P903 ;---- ;Lindau (Swn)         ; 47.32 ;   9.41 
- P904 ;---- ;Siegsdorf-Hoell      ; 47.50 ;  12.39 
+ P904 ;---- ;Siegsdorf-Höll      ; 47.50 ;  12.39 
  P905 ;---- ;Weiler-Simmerberg (K ; 47.34 ;   9.54 
  P908 ;---- ;Oberreute            ; 47.33 ;   9.56 
  P910 ;---- ;Hellengerst          ; 47.40 ;  10.12 
@@ -5286,7 +5286,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P942 ;---- ;Bad Kohlgrub         ; 47.40 ;  11.05 
  P944 ;---- ;Oberammergau         ; 47.36 ;  11.04 
  P945 ;---- ;Schlehdorf           ; 47.40 ;  11.19 
- P946 ;---- ;Mehring, Kr. Altoett ; 48.11 ;  12.49 
+ P946 ;---- ;Mehring, Kr. Altött ; 48.11 ;  12.49 
  P947 ;---- ;Kochel-Einsiedl (Kra ; 47.34 ;  11.18 
  P948 ;---- ;Mittenwald-B.Wiesen  ; 47.29 ;  11.16 
  P949 ;---- ;Mittenwald/Obb.      ; 47.26 ;  11.16 
@@ -5306,7 +5306,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P975 ;---- ;Kiefersfelden        ; 47.37 ;  12.10 
  P977 ;---- ;Oberaudorf           ; 47.40 ;  12.11 
  P979 ;---- ;Samerberg-Geisenkam  ; 47.47 ;  12.13 
- P981 ;---- ;Unterwoessen-Hinterw ; 47.43 ;  12.28 
+ P981 ;---- ;Unterwössen-Hinterw ; 47.43 ;  12.28 
  P982 ;---- ;Reit Im Winkel 2     ; 47.41 ;  12.28 
  P983 ;---- ;Ruhpolding (Klaeranl ; 47.46 ;  12.38 
  P986 ;---- ;Inzell               ; 47.46 ;  12.45 
@@ -5321,7 +5321,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  P997 ;---- ;Berchtesgaden/Jenner ; 47.36 ;  13.01 
  Q006 ;---- ;Seckenheim           ; 49.27 ;   8.33 
  Q027 ;---- ;Neckargemünd-Kleing ; 49.23 ;   8.48 
- Q033 ;---- ;Koenigheim           ; 49.37 ;   9.36 
+ Q033 ;---- ;Königheim           ; 49.37 ;   9.36 
  Q047 ;---- ;Elztal-Rittersbach   ; 49.26 ;   9.14 
  Q053 ;---- ;Walldürn            ; 49.35 ;   9.24 
  Q055 ;---- ;Buchen,Kr.Neckar-Od. ; 49.31 ;   9.19 
@@ -5330,7 +5330,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  Q060 ;---- ;Stockach             ; 47.52 ;   9.01 
  Q061 ;---- ;Notzingen            ; 48.40 ;   9.28 
  Q062 ;---- ;Freudenberg/Main-Box ; 49.46 ;   9.25 
- Q066 ;---- ;Lauda-Koenigshofen-H ; 49.33 ;   9.38 
+ Q066 ;---- ;Lauda-Königshofen-H ; 49.33 ;   9.38 
  Q067 ;---- ;Wiesensteig          ; 48.34 ;   9.38 
  Q068 ;---- ;Holzspitze           ; 49.27 ;   9.33 
  Q076 ;---- ;Bad Mergentheim-Neun ; 49.29 ;   9.46 
@@ -5338,13 +5338,13 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  Q104 ;---- ;Waghaeusel-Kirrlach  ; 49.14 ;   8.32 
  Q105 ;---- ;Philippsburg Kkw     ; 49.15 ;   8.26 
  Q132 ;---- ;Obrigheim            ; 49.22 ;   9.05 
- Q152 ;---- ;Moeckmühl (Lubw)    ; 49.19 ;   9.22 
+ Q152 ;---- ;Möckmühl (Lubw)    ; 49.19 ;   9.22 
  Q165 ;---- ;Ingelfingen-Stachen. ; 49.20 ;   9.42 
  Q171 ;---- ;Kupferzell-Rechbach  ; 49.14 ;   9.40 
  Q208 ;---- ;Karlsruhe            ; 49.00 ;   8.27 
  Q218 ;---- ;Bretten, Kreis Karls ; 49.02 ;   8.43 
  Q221 ;---- ;Eppingen-Elsenz      ; 49.10 ;   8.51 
- Q222 ;---- ;Koenigsbach-Stein, E ; 48.58 ;   8.35 
+ Q222 ;---- ;Königsbach-Stein, E ; 48.58 ;   8.35 
  Q241 ;---- ;Sulmtal              ; 49.10 ;   9.15 
  Q242 ;---- ;Obersulm-Willsbach   ; 49.08 ;   9.21 
  Q246 ;---- ;Neckarwestheim Kkw   ; 49.02 ;   9.10 
@@ -5361,7 +5361,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  Q327 ;---- ;Herrenalb, Bad (Lubw ; 48.48 ;   8.26 
  Q332 ;---- ;Pforzheim-Ispringen  ; 48.56 ;   8.42 
  Q333 ;---- ;Bruchsal-Heidelsheim ; 49.07 ;   8.38 
- Q334 ;---- ;Abtsgmünd-Untergroe ; 48.55 ;   9.55 
+ Q334 ;---- ;Abtsgmünd-Untergrö ; 48.55 ;   9.55 
  Q340 ;---- ;Vaihingen/ Enz       ; 48.55 ;   8.57 
  Q341 ;---- ;Sachsenheim          ; 48.57 ;   9.04 
  Q348 ;---- ;Engelberg            ; 48.48 ;   9.02 
@@ -5379,7 +5379,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  Q411 ;---- ;Baden-Baden-Geroldsa ; 48.44 ;   8.15 
  Q412 ;---- ;Ihringen             ; 48.02 ;   7.38 
  Q414 ;---- ;Forbach (Lubw)       ; 48.40 ;   8.21 
- Q424 ;---- ;Enzkloesterle        ; 48.40 ;   8.28 
+ Q424 ;---- ;Enzklösterle        ; 48.40 ;   8.28 
  Q425 ;---- ;Simmersfeld          ; 48.37 ;   8.31 
  Q430 ;---- ;Liebenzell, Bad (Lub ; 48.46 ;   8.44 
  Q437 ;---- ;Neubulach-Oberhaugst ; 48.39 ;   8.41 
@@ -5422,7 +5422,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  Q715 ;---- ;Haslach Im Kinzigtal ; 48.17 ;   8.05 
  Q716 ;---- ;Simonswald-Obersimon ; 48.05 ;   8.05 
  Q731 ;---- ;Eschbronn-Mariazell  ; 48.11 ;   8.28 
- Q732 ;---- ;Koenigsfeld/Schwarzw ; 48.08 ;   8.26 
+ Q732 ;---- ;Königsfeld/Schwarzw ; 48.08 ;   8.26 
  Q733 ;---- ;Rottweil             ; 48.11 ;   8.38 
  Q738 ;---- ;Villingen-Schwenning ; 48.03 ;   8.28 
  Q739 ;---- ;Neuhausen Ob Eck-Unt ; 47.57 ;   8.59 
@@ -5459,7 +5459,7 @@ P0650 ;GOBD ;Diass-Thies Airport  ; 14.40 ; -17.04
  Q918 ;---- ;Waldshut Kkw         ; 47.37 ;   8.13 
  Q922 ;---- ;ühlingen-Birkendorf ; 47.45 ;   8.19 
  Q925 ;---- ;Weilheim-Bierbronnen ; 47.41 ;   8.12 
- Q926 ;---- ;Wutoeschingen-Ofter. ; 47.41 ;   8.23 
+ Q926 ;---- ;Wutöschingen-Ofter. ; 47.41 ;   8.23 
  Q942 ;---- ;Singen               ; 47.46 ;   8.49 
  Q945 ;---- ;Gailingen            ; 47.42 ;   8.44 
  Q946 ;---- ;Gottmadingen         ; 47.44 ;   8.47 
@@ -5547,13 +5547,13 @@ W5843 ;---- ;Kap Farvell          ; 58.05 ; -43.28
 W5906 ;---- ;Ndl.Hebriden         ; 58.44 ;  -5.35 
 W5922 ;---- ;Pentl-Farv2          ; 59.02 ; -21.43 
 W6003 ;---- ;Pentlands            ; 59.41 ;  -3.07 
-W6006 ;---- ;Faroer               ; 60.25 ;  -5.34 
+W6006 ;---- ;Farör               ; 60.25 ;  -5.34 
 W6010 ;---- ;60Nord10West         ; 59.53 ; -10.02 
 W6015 ;---- ;Pentl-Farv1          ; 60.00 ; -15.00 
 W6031 ;---- ;Pentl-Farv3          ; 60.28 ; -31.13 
-W6050 ;---- ;Sw-Groenland         ; 60.16 ; -49.59 
+W6050 ;---- ;Sw-Grönland         ; 60.16 ; -49.59 
 W6102 ;---- ;Shetlands            ; 60.53 ;  -1.35 
-W6138 ;---- ;Se-Groenland         ; 61.11 ; -38.30 
+W6138 ;---- ;Se-Grönland         ; 61.11 ; -38.30 
 W6458 ;---- ;Davisstr1            ; 64.00 ; -58.00 
 W6531 ;---- ;Dohrnbank            ; 64.45 ; -30.33 
 W7041 ;---- ;Südl.Nantucket Is.  ; 41.00 ; -70.00 
@@ -5590,16 +5590,16 @@ W9853 ;---- ;Winnipeg-See         ; 53.00 ; -98.00
  X430 ;---- ;Dahme                ; 51.52 ;  13.26 
  X432 ;---- ;Friesack             ; 52.46 ;  12.35 
  X434 ;---- ;Wittenberge          ; 53.00 ;  11.46 
- X435 ;---- ;Schoenborn           ; 51.36 ;  13.30 
+ X435 ;---- ;Schönborn           ; 51.36 ;  13.30 
  X438 ;---- ;Luckenwalde          ; 52.10 ;  13.09 
  X439 ;---- ;Bliesdorf            ; 52.41 ;  14.10 
- X452 ;---- ;Goerlitz             ; 51.10 ;  14.57 
+ X452 ;---- ;Görlitz             ; 51.10 ;  14.57 
  X454 ;---- ;Schwedt              ; 53.04 ;  14.16 
  X479 ;---- ;Middelhagen          ; 54.20 ;  13.42 
  X480 ;---- ;Blandow              ; 54.34 ;  13.35 
  X481 ;---- ;Bohlendorf           ; 54.36 ;  13.17 
  X482 ;---- ;Gnoien               ; 53.58 ;  12.42 
- X483 ;---- ;Hoexter              ; 51.47 ;   9.24 
+ X483 ;---- ;Höxter              ; 51.47 ;   9.24 
  X484 ;---- ;Hogfgeismar          ; 51.30 ;   9.23 
  X485 ;---- ;Bevern               ; 51.52 ;   9.30 
  X486 ;---- ;Oranienburg          ; 52.45 ;  13.12 
@@ -5607,11 +5607,11 @@ Y0206 ;---- ;Lest                 ; 48.21 ;  19.19
 Y0208 ;EGUN ;Mildenhall Raf       ; 52.22 ;   0.29 
 Y0209 ;ETAR ;Ramstein             ; 49.26 ;   7.35 
 Y0210 ;ETAD ;Spangdahlem          ; 49.58 ;   6.41 
- Z001 ;---- ;Gramais/Oesterreich  ; 47.16 ;  10.32 
- Z002 ;---- ;Hinterhornbach/Oeste ; 47.22 ;  10.28 
- Z003 ;---- ;Untergschwend/Oester ; 47.31 ;  10.30 
- Z004 ;---- ;Achenkirch/Oesterrei ; 47.31 ;  11.42 
- Z901 ;---- ;Hoermoos             ; 47.30 ;  10.00 
+ Z001 ;---- ;Gramais/österreich  ; 47.16 ;  10.32 
+ Z002 ;---- ;Hinterhornbach/öste ; 47.22 ;  10.28 
+ Z003 ;---- ;Untergschwend/öster ; 47.31 ;  10.30 
+ Z004 ;---- ;Achenkirch/österrei ; 47.31 ;  11.42 
+ Z901 ;---- ;Hörmoos             ; 47.30 ;  10.00 
  Z902 ;---- ;Hochgratbahn         ; 47.30 ;  10.04 
  Z904 ;---- ;Kanzelwand           ; 47.20 ;  10.12 
  Z905 ;---- ;Fellhorn             ; 47.20 ;  10.13 
@@ -5632,12 +5632,12 @@ Y0210 ;ETAD ;Spangdahlem          ; 49.58 ;   6.41
  Z924 ;---- ;Linderspitze         ; 47.26 ;  11.18 
  Z925 ;---- ;Fahrenberg           ; 47.36 ;  11.19 
  Z926 ;---- ;Herzogstandbahn      ; 47.36 ;  11.19 
- Z928 ;---- ;Schroedelstein       ; 47.40 ;  11.31 
+ Z928 ;---- ;Schrödelstein       ; 47.40 ;  11.31 
  Z929 ;---- ;Brauneck             ; 47.40 ;  11.31 
  Z931 ;---- ;Brecherspitze        ; 47.41 ;  11.52 
  Z932 ;---- ;Spitzingsee          ; 47.40 ;  11.53 
  Z934 ;---- ;Wendelstein-Soin     ; 47.42 ;  12.01 
- Z936 ;---- ;Moeslarnalm          ; 47.45 ;  12.21 
+ Z936 ;---- ;Möslarnalm          ; 47.45 ;  12.21 
  Z937 ;---- ;Kampenwand           ; 47.45 ;  12.21 
  Z939 ;---- ;Dürrnbachhorn       ; 47.40 ;  12.36 
  Z940 ;---- ;Rauschberg           ; 47.44 ;  12.41 
@@ -5646,5 +5646,5 @@ Y0210 ;ETAD ;Spangdahlem          ; 49.58 ;   6.41
  Z944 ;---- ;Wartsteinhütte      ; 47.39 ;  12.49 
  Z946 ;---- ;Kühroint            ; 47.34 ;  12.58 
  Z947 ;---- ;Funtenseetaürn      ; 47.29 ;  12.58 
- Z948 ;---- ;Hoellgraben          ; 47.37 ;  13.00 
+ Z948 ;---- ;Höllgraben          ; 47.37 ;  13.00 
  Z949 ;---- ;Jenner               ; 47.35 ;  13.01 
