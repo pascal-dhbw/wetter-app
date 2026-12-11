@@ -85,7 +85,7 @@ function Home() {
         </section>
       </main>
 
-      <footer className="footer">Wetterdaten: Deutscher Wetterdienst</footer>
+      <footer className="footer">Wetterdaten: Deutscher Wetterdienst <br/>© Pascal Lieb, Layth Alaboud, Sophia Studinger, Jimmy Duong</footer>
     </>
   )
 }
